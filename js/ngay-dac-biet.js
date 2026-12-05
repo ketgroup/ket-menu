@@ -66,7 +66,7 @@ window.KET_NGAY_DAC_BIET = [
     box.addEventListener("click", function (ev) {
       var c = ev.target.closest(".teaser-chip"); if (!c) return;
       var e = window.KET_EVENTS[+c.getAttribute("data-ev")]; if (e && (e.preorder || e.teaserOnly)) return;
-      var t = document.querySelector('.event-btn[data-ev="' + c.getAttribute("data-ev") + '"]'); if (!t) return;
+      var t = document.querySelector('.event-card[data-ev="' + c.getAttribute("data-ev") + '"]'); if (!t) return;
       ev.preventDefault();
       t.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
       t.classList.remove("ev-noi"); void t.offsetWidth; t.classList.add("ev-noi");
