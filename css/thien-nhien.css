@@ -294,3 +294,16 @@ select { color: var(--muc) !important; }
 .tv-khung .tv-the-ten { font-size: 11px; left: 8%; bottom: 14%; } .tv-khung--mong .tv-the-ten { font-size: 8px; }
 .tv-khung .tv-the-ten small { font-size: 5px; letter-spacing: .12em; }
 .teaser-dac-biet { margin-left: 0 !important; margin-right: 0 !important; width: auto !important; max-width: none !important; }
+
+/* ——— Bìa thật từ trang 1 file menu ——— */
+.sach-bia {
+  padding: 0 !important;
+  background: #1a1612 !important;
+  overflow: hidden;
+}
+.sach-bia img {
+  display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top;
+  border-radius: inherit; pointer-events: none;
+  /* chừa mép gáy (inset shadow bên trái vẫn hiện) */
+}
+.sach-bia::before { opacity: .18; z-index: 1; } /* lá cây rất nhạt, không đè bìa */
