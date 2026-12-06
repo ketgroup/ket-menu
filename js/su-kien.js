@@ -1,47 +1,89 @@
-/* Dữ liệu sự kiện trang chủ. K5 Latin Dance: một thẻ Thứ 4 & Thứ 6 (không tách Social / Latin). Thêm sự kiện: thêm 1 object vào mảng KET_EVENTS.
-   thu: ngày trong tuần theo giờ VN (0=CN … 6=T7) hoặc "moi" = mỗi ngày, dùng cho khung HÔM NAY; ten: tên; quan: mã quán; lich: chữ hiện dòng 2; href: link khi bấm; icon: emoji; mau/rgb: màu quán. */
+/* Dữ liệu sự kiện trang chủ (t2154u 06/12/2026): 6 sự kiện có poster/ảnh thật do Bảo Trâm gửi nhóm MKT Tổng 01:05–01:17 06/12.
+   Thêm sự kiện: thêm 1 object vào KET_EVENTS.
+   thu: ngày trong tuần theo giờ VN (0=CN … 6=T7) hoặc "moi" = mỗi ngày (khung HÔM NAY); ten/quan/lich: CHỮ HIỂN THỊ — chỉ lấy đúng chữ trên poster hoặc chú thích;
+   album: danh sách ảnh (ảnh đầu = bìa/poster, bấm thẻ xem cả album); href: link khi không có album; icon: emoji; mau/rgb: màu quán.
+   Sự kiện không có album = thẻ chữ (chưa có ảnh thật, không dùng ảnh tạm). */
 window.KET_EVENTS = [
-  { thu: [3, 5], ten: "Latin Dance", quan: "Kết Fai", lich: "Thứ 4 & Thứ 6", href: "pre-order-k5.html", preorder: true, freeEntry: true, badgeRow: true, anh: "img/su-kien/latin-dance-k5.jpg", anhPos: "top", anhLoai: "poster", icon: "💃", mau: "#9A5F8C", rgb: "154,95,140" },
-  { thu: [5], ten: "Ladies Night", quan: "Kết Underground", lich: "Thứ 6 · Mua 1 tặng 1 cocktail", href: "k9.html", anh: "img/journal/q-k9.webp", anhPos: "center", anhLoai: "tam", icon: "💋", mau: "#B4483A", rgb: "180,72,58" },
-  { thu: [2], ten: "You Are Bartender", quan: "Kết Bar", lich: "Thứ 3 · Vào quầy tự pha, giảm 50% ly đó", href: "k1.html", anh: "img/journal/lab-dem.webp", anhPos: "center", anhLoai: "tam", icon: "🍸", mau: "#C4622D", rgb: "196,98,45" },
-  { thu: [3], ten: "Extra Happy Hour", quan: "Kết High", lich: "Thứ 4 · Mua 1 tặng 1 tới 21:30 · DJ Minh", href: "k2.html", anh: "img/journal/dj.webp", anhPos: "center", anhLoai: "tam", icon: "🎧", mau: "#6E8B4B", rgb: "110,139,75" },
-  { thu: [0], ten: "Extra Happy Hour", quan: "Kết Fai", lich: "Chủ nhật · Mua 1 tặng 1 tới 21:30 · DJ Minh", href: "k5.html", anh: "img/journal/q-k5.webp", anhPos: "center", anhLoai: "tam", icon: "🎧", mau: "#9A5F8C", rgb: "154,95,140" },
-  { thu: [6], ten: "Extra Happy Hour", quan: "Kết Underground", lich: "Thứ 7 · Mua 1 tặng 1 tới 21:30 · DJ Minh", href: "k9.html", anh: "img/journal/lab-dj.webp", anhPos: "center", anhLoai: "tam", icon: "🎧", mau: "#B4483A", rgb: "180,72,58" },
-  { thu: "moi", ten: "Happy Hour", quan: "Tất cả các quán", lich: "Mỗi ngày 19:30–20:30 · Buy 1 round get 1 round", href: "#venue-list-home-wrap", anh: "img/journal/c2.webp", anhPos: "center", anhLoai: "tam", icon: "🥂", mau: "#5B7A37", rgb: "91,122,55" },
+  { thu: [2], ten: "You’re Bartender", quan: "Kết Bar", lich: "Thứ 3 hằng tuần · 20:30 – 22:30 · Giảm 50% cho khách tham gia vào quầy pha chế", href: "k1.html", venueHref: "k1.html",
+    album: ["img/su-kien/you-re-bartender-k1/01.webp","img/su-kien/you-re-bartender-k1/02.webp","img/su-kien/you-re-bartender-k1/03.webp","img/su-kien/you-re-bartender-k1/04.webp"], icon: "🍸", mau: "#C4622D", rgb: "196,98,45" },
+  { thu: [3], ten: "Wednesday Social", quan: "Kết Fai", lich: "Thứ 4 · Bachata, Salsa & Kizomba · Every cocktail = 1 free drink", href: "pre-order-k5.html", venueHref: "k5.html", preorder: true, freeEntry: true,
+    album: ["img/su-kien/wednesday-social-k5/01.webp","img/su-kien/wednesday-social-k5/02.webp","img/su-kien/wednesday-social-k5/03.webp"], icon: "💃", mau: "#9A5F8C", rgb: "154,95,140" },
+  { thu: [3], ten: "Extra Happy Hour", quan: "Kết High", lich: "Thứ 4 · Từ 21:30 · Buy 1 round get 1 round · DJ anh Minh", href: "k2.html", venueHref: "k2.html",
+    album: ["img/su-kien/dj-minh-k2/01.webp","img/su-kien/dj-minh-k2/02.webp","img/su-kien/dj-minh-k2/03.webp","img/su-kien/dj-minh-k2/04.webp","img/su-kien/dj-minh-k2/05.webp","img/su-kien/dj-minh-k2/06.webp"], icon: "🎧", mau: "#6E8B4B", rgb: "110,139,75" },
+  { thu: [5], ten: "Ladies Night", quan: "Kết Underground", lich: "Thứ 6 · 19:30 – 22:30 · Buy 1 get 1 for all ladies", href: "k9.html", venueHref: "k9.html",
+    album: ["img/su-kien/ladies-night-k9/01.webp","img/su-kien/ladies-night-k9/02.webp","img/su-kien/ladies-night-k9/03.webp","img/su-kien/ladies-night-k9/04.webp","img/su-kien/ladies-night-k9/05.webp","img/su-kien/ladies-night-k9/06.webp"], icon: "💋", mau: "#B4483A", rgb: "180,72,58" },
+  { thu: [5], ten: "Friday Sensual Night", quan: "Kết Fai", lich: "Thứ 6 · 21:30 – 23:30 · Bachata & Zouk", href: "pre-order-k5.html", venueHref: "k5.html", preorder: true, freeEntry: true,
+    album: ["img/su-kien/friday-sensual-k5/01.webp","img/su-kien/friday-sensual-k5/02.webp","img/su-kien/friday-sensual-k5/03.webp","img/su-kien/friday-sensual-k5/04.webp"], icon: "🌙", mau: "#9A5F8C", rgb: "154,95,140" },
+  { thu: [6], ten: "DJ thứ 7", quan: "Kết Underground", lich: "Thứ 7 · DJ", href: "k9.html", venueHref: "k9.html",
+    album: ["img/su-kien/dj-k9-thu7/01.webp","img/su-kien/dj-k9-thu7/02.webp","img/su-kien/dj-k9-thu7/03.webp","img/su-kien/dj-k9-thu7/04.webp","img/su-kien/dj-k9-thu7/05.webp"], icon: "🎧", mau: "#B4483A", rgb: "180,72,58" },
+  /* Chưa có ảnh thật trong lô 06/12 → thẻ chữ, giữ chữ cũ */
+  { thu: [0], ten: "Extra Happy Hour", quan: "Kết Fai", lich: "Chủ nhật · Mua 1 tặng 1 tới 21:30 · DJ Minh", href: "k5.html", icon: "🎧", mau: "#9A5F8C", rgb: "154,95,140" },
+  { thu: "moi", ten: "Happy Hour", quan: "Tất cả các quán", lich: "Mỗi ngày 19:30–20:30 · Buy 1 round get 1 round", href: "#venue-list-home-wrap", icon: "🥂", mau: "#5B7A37", rgb: "91,122,55" },
   { thu: "moi", ten: "Giảm 15%", quan: "Tất cả các quán", lich: "Mỗi ngày · Phi công / tiếp viên / bartender (xuất trình ID hoặc trang cá nhân)", href: "#venue-list-home-wrap", icon: "✈️", mau: "#C4883A", rgb: "196,136,58", teaserOnly: true }
 ];
 (function(){
   function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-  function tagHtml(e){
-    if (e.badgeRow && e.freeEntry && e.preorder) {
-      return '<span class="event-badge-row">' +
-        '<span class="event-tag event-tag--free">Free entry</span>' +
-        '<span class="event-tag event-tag--po">Pre-order ›</span></span>';
-    }
-    var inner = "";
-    if (e.freeEntry) inner += '<span class="event-tag event-tag--free">Free entry</span>';
-    if (e.preorder) inner += '<span class="event-tag event-tag--po">Pre-order ›</span>';
-    if (!inner) return "";
-    return '<span class="event-tags">' + inner + "</span>";
-  }
-  function badgeCls(e){
-    if (e.badgeRow) return " has-badge-row";
-    return e.freeEntry || e.preorder ? " has-event-tags" : "";
-  }
   function render(){
     var root=document.getElementById("event-strip"); if(!root) return;
-    var stripEvs = window.KET_EVENTS.filter(function(e){ return !e.teaserOnly; });
-    root.classList.toggle('one', stripEvs.length===1);
-    root.innerHTML = window.KET_EVENTS.map(function(e,i){
-      if (e.teaserOnly) return "";
-      var tags = "";
-      if (e.freeEntry) tags += '<span class="ec-tag ec-tag--free">Free entry</span>';
-      if (e.preorder) tags += '<span class="ec-tag ec-tag--po">Pre-order ›</span>';
-      var img = e.anh ? '<img class="ec-anh" src="'+esc(e.anh)+'" alt="'+esc(e.ten+" · "+e.quan)+'" loading="lazy" decoding="async" style="object-position:50% '+(e.anhPos==="top"?"0%":"50%")+'">' : '<span class="ec-anh ec-anh--trong" aria-hidden="true">'+esc(e.icon)+'</span>';
-      return '<a data-ev="'+i+'" class="event-card" href="'+esc(e.href)+'" style="--c:'+esc(e.mau)+';--rgb:'+esc(e.rgb)+'">'+img+
-        (tags?'<span class="ec-tags">'+tags+'</span>':'')+
-        '<span class="ec-text"><small>'+esc(e.quan)+'</small><b>'+esc(e.ten)+'</b><em>'+esc(e.lich)+'</em></span></a>';
-    }).join("");
+    var evs = window.KET_EVENTS;
+    var html = "", chu = "";
+    evs.forEach(function(e,i){
+      if (e.teaserOnly) return;
+      var st = ' style="--c:'+esc(e.mau)+';--rgb:'+esc(e.rgb)+'"';
+      if (e.album && e.album.length) {
+        var tags = "";
+        if (e.freeEntry) tags += '<span class="ec-tag ec-tag--free">Free entry</span>';
+        if (e.preorder) tags += '<span class="ec-tag ec-tag--po">Pre-order</span>';
+        html += '<button type="button" data-ev="'+i+'" class="event-card" aria-label="'+esc(e.ten+" · "+e.quan+": xem ảnh")+'"'+st+'>'+
+          '<span class="ec-khung"><span class="ec-nen" style="background-image:url('+esc(e.album[0])+')"></span>'+
+          '<img class="ec-anh" src="'+esc(e.album[0])+'" alt="'+esc(e.ten+" · "+e.quan)+'" loading="lazy" decoding="async">'+
+          (tags?'<span class="ec-tags">'+tags+'</span>':'')+
+          '<span class="ec-dem">'+e.album.length+' ảnh</span></span>'+
+          '<span class="ec-text"><small>'+esc(e.quan)+'</small><b>'+esc(e.ten)+'</b><em>'+esc(e.lich)+'</em></span></button>';
+      } else {
+        chu += '<a data-ev="'+i+'" class="event-card event-card--chu" href="'+esc(e.href)+'"'+st+'><span class="ec-ic" aria-hidden="true">'+esc(e.icon)+'</span>'+
+          '<span class="ec-text"><small>'+esc(e.quan)+'</small><b>'+esc(e.ten)+'</b><em>'+esc(e.lich)+'</em></span></a>';
+      }
+    });
+    root.classList.remove('one');
+    root.innerHTML = html + (chu ? '<div class="event-chu">'+chu+'</div>' : '');
   }
+
+  /* ——— Xem album (bấm thẻ) ——— */
+  var box = null, cur = null;
+  function build(){
+    if (box) return box;
+    box = document.createElement("div");
+    box.className = "alb"; box.hidden = true; box.setAttribute("role","dialog"); box.setAttribute("aria-modal","true");
+    box.innerHTML = '<div class="alb-nen"></div><div class="alb-tren"><div class="alb-tit"></div><button type="button" class="alb-dong" aria-label="Đóng">✕</button></div>'+
+      '<div class="alb-ray" tabindex="0"></div><div class="alb-duoi"><div class="alb-lich"></div><div class="alb-so"></div><div class="alb-nut"></div></div>';
+    document.body.appendChild(box);
+    box.querySelector(".alb-dong").addEventListener("click", dong);
+    box.querySelector(".alb-nen").addEventListener("click", dong);
+    document.addEventListener("keydown", function(ev){ if (box.hidden) return; if (ev.key==="Escape") dong(); if (ev.key==="ArrowRight") buoc(1); if (ev.key==="ArrowLeft") buoc(-1); });
+    box.querySelector(".alb-ray").addEventListener("scroll", function(){
+      var r = this; var n = Math.round(r.scrollLeft / r.clientWidth) + 1; box.querySelector(".alb-so").textContent = n + " / " + cur.album.length;
+    }, { passive: true });
+    return box;
+  }
+  function buoc(d){ var r = box.querySelector(".alb-ray"); r.scrollBy({ left: d*r.clientWidth, behavior: "smooth" }); }
+  function mo(e){
+    build(); cur = e;
+    box.querySelector(".alb-tit").textContent = e.ten + " · " + e.quan;
+    box.querySelector(".alb-lich").textContent = e.lich;
+    var ray = box.querySelector(".alb-ray");
+    ray.innerHTML = e.album.map(function(u,i){ return '<figure class="alb-trang"><img src="'+esc(u)+'" alt="'+esc(e.ten+" · "+e.quan+" — ảnh "+(i+1))+'" decoding="async"'+(i>1?' loading="lazy"':'')+'></figure>'; }).join("");
+    box.querySelector(".alb-so").textContent = "1 / " + e.album.length;
+    var nut = '<a class="alb-btn" href="'+esc(e.venueHref||e.href)+'">Xem menu quán</a>';
+    if (e.preorder) nut = '<a class="alb-btn alb-btn--po" href="'+esc(e.href)+'">Pre-order</a>' + nut;
+    box.querySelector(".alb-nut").innerHTML = nut;
+    box.hidden = false; document.documentElement.classList.add("alb-mo"); ray.scrollLeft = 0; ray.focus({ preventScroll: true });
+  }
+  function dong(){ if (!box) return; box.hidden = true; document.documentElement.classList.remove("alb-mo"); }
+  document.addEventListener("click", function(ev){
+    var c = ev.target.closest && ev.target.closest("button.event-card"); if (!c) return;
+    var e = window.KET_EVENTS[+c.getAttribute("data-ev")]; if (e && e.album) mo(e);
+  });
+
   if (document.readyState==="loading") document.addEventListener("DOMContentLoaded",render); else render();
 })();

@@ -307,3 +307,44 @@ select { color: var(--muc) !important; }
   /* chừa mép gáy (inset shadow bên trái vẫn hiện) */
 }
 .sach-bia::before { opacity: .18; z-index: 1; } /* lá cây rất nhạt, không đè bìa */
+
+/* ═══ Sự kiện (t2154u): thẻ có poster thật + xem album ═══ */
+.event-strip { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 14px 12px !important; }
+button.event-card { all: unset; box-sizing: border-box; display: flex; flex-direction: column; min-width: 0; aspect-ratio: auto !important; border-radius: 20px; overflow: hidden; cursor: pointer; background: var(--giay); border: 1px solid rgba(120,104,60,.14); box-shadow: 0 10px 24px -8px rgba(47,58,34,.35), 0 2px 6px rgba(47,58,34,.1); -webkit-tap-highlight-color: transparent; transition: transform .25s; color: var(--muc); }
+button.event-card::after { display: none; }
+button.event-card:active { transform: scale(.97); }
+button.event-card:focus-visible { outline: 3px solid var(--cam); outline-offset: 2px; }
+.event-strip .event-card:last-child:nth-child(odd) { grid-column: auto; aspect-ratio: auto !important; }
+.ec-khung { position: relative; display: block; aspect-ratio: 9 / 14; overflow: hidden; background: #1b2012; }
+.ec-nen { position: absolute; inset: -20px; background-size: cover; background-position: center; filter: blur(22px) saturate(1.1) brightness(.8); }
+.ec-khung .ec-anh { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: contain; }
+.ec-khung .ec-tags { z-index: 2; }
+.ec-dem { position: absolute; z-index: 2; right: 8px; bottom: 8px; padding: 3px 9px; border-radius: 999px; background: rgba(20,26,12,.72); color: #fff; font: 700 11px/1.3 var(--font-ui); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+button.event-card .ec-text, .event-card--chu .ec-text { position: static; padding: 10px 12px 13px; background: var(--giay); display: block; }
+button.event-card .ec-text small, .event-card--chu .ec-text small { background: var(--c); }
+button.event-card .ec-text b, .event-card--chu .ec-text b { color: var(--muc); text-shadow: none; font-size: 17px; }
+button.event-card .ec-text em, .event-card--chu .ec-text em { color: var(--muc-2); font-size: 12.5px; line-height: 1.35; }
+.event-chu { grid-column: 1 / -1; display: grid; gap: 10px; }
+.event-card--chu { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 12px; padding: 4px 14px 4px 10px; border-radius: 18px; background: var(--giay); border: 1px solid rgba(120,104,60,.14); box-shadow: var(--bong); color: var(--muc); text-decoration: none; cursor: pointer; border-left: 5px solid var(--c); }
+.event-card--chu::after { display: none; }
+.ec-ic { font-size: 26px; flex: none; }
+.event-card--chu .ec-text { padding: 10px 0; flex: 1; min-width: 0; }
+
+/* Album toàn màn hình */
+html.alb-mo, html.alb-mo body { overflow: hidden; }
+.alb { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; font-family: var(--font-ui); }
+.alb[hidden] { display: none; }
+.alb-nen { position: absolute; inset: 0; background: rgba(28, 34, 18, .94); }
+.alb-tren, .alb-duoi { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: calc(10px + env(safe-area-inset-top, 0px)) 14px 10px; color: #fff; }
+.alb-tit { font: 700 17px/1.2 var(--brand-serif); }
+.alb-dong { all: unset; flex: none; width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,.16); text-align: center; line-height: 38px; font-size: 18px; color: #fff; cursor: pointer; }
+.alb-ray { position: relative; z-index: 1; flex: 1; min-height: 0; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; outline: none; }
+.alb-ray::-webkit-scrollbar { display: none; }
+.alb-trang { flex: 0 0 100%; margin: 0; padding: 0 10px; scroll-snap-align: center; display: flex; align-items: center; justify-content: center; }
+.alb-trang img { max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 14px; object-fit: contain; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+.alb-duoi { flex-wrap: wrap; padding: 10px 14px calc(14px + env(safe-area-inset-bottom, 0px)); }
+.alb-lich { flex: 1 1 100%; font: 500 13.5px/1.4 var(--font-ui); color: rgba(255,255,255,.9); }
+.alb-so { font: 700 13px/1 var(--font-ui); color: rgba(255,255,255,.75); }
+.alb-nut { display: flex; gap: 8px; margin-left: auto; }
+.alb-btn { padding: 10px 16px; border-radius: 999px; background: #fffdf7; color: var(--olive-dam); font: 700 14px/1 var(--font-ui); text-decoration: none; }
+.alb-btn--po { background: var(--cam); color: #fff; }
