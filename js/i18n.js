@@ -1,7 +1,7 @@
 /* Đa ngôn ngữ cho menu Kết. Dữ liệu: i18n/<mã>.json (bản js/lang/<mã>.js để tải).
    Khoá từ điển = chữ tiếng Việt gốc. Chỉ đổi chữ hiển thị, không đổi giá trị gửi đi. */
 (function () {
-  var V = "20261111a";
+  var V = "20261207d";
 
   var LANGS = [
     ["vi","Tiếng Việt","VI"],["en","English","EN"],["zh-Hans","中文简体","简"],["zh-Hant","中文繁體","繁"],
@@ -149,8 +149,10 @@
   if (lang === "vi") { ready(mountButtons); return; }
   root.classList.add("kg-i18n-wait");
   setTimeout(function () { root.classList.remove("kg-i18n-wait"); }, 2500);
+  var here = (document.currentScript && document.currentScript.src) || "";
+  var base = here.replace(/js\/i18n\.js(\?.*)?$/, "");
   var s = document.createElement("script");
-  s.src = "js/lang/" + lang + ".js?v=" + V;
+  s.src = base + "js/lang/" + lang + ".js?v=" + V;
   s.onload = function () { D = window.KET_I18N_DATA.t; P = window.KET_I18N_DATA.p; ready(function () { mountButtons(); startTranslate(); }); };
   s.onerror = function () { root.classList.remove("kg-i18n-wait"); ready(mountButtons); };
   document.head.appendChild(s);
