@@ -181,7 +181,9 @@
     "Bạc": "실버",
     "Vàng": "골드",
     "Kim Cương": "다이아몬드",
-    "Mua 1 round tặng 1 round": "1 round 구매 시 1 round 제공"
+    "Mua 1 round tặng 1 round": "1라운드 구매 시 1라운드 증정",
+    "Mua 1 round tặng 1 round tới 21:30": "1라운드 구매 시 1라운드 증정 · 21:30까지",
+    "cả bàn mỗi người gọi 1 ly": "테이블 전원 각 1잔 주문"
   },
   "p": {
     "gift": "무료 메뉴 {a}/{b} 선택",

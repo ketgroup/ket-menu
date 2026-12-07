@@ -181,7 +181,9 @@
     "Bạc": "Silver",
     "Vàng": "Gold",
     "Kim Cương": "Diamond",
-    "Mua 1 round tặng 1 round": "Bumili ng 1 round, libre ang 1 round"
+    "Mua 1 round tặng 1 round": "Bumili ng 1 round, libre ang 1 round",
+    "Mua 1 round tặng 1 round tới 21:30": "Bumili ng 1 round, libre ang 1 round hanggang 21:30",
+    "cả bàn mỗi người gọi 1 ly": "bawat isa sa mesa ay mag-order ng 1 inumin"
   },
   "p": {
     "gift": "{a}/{b} libreng item ang napili",

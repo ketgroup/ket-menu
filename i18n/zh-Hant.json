@@ -181,7 +181,9 @@
     "Bạc": "白銀",
     "Vàng": "黃金",
     "Kim Cương": "鑽石",
-    "Mua 1 round tặng 1 round": "買 1 round 送 1 round"
+    "Mua 1 round tặng 1 round": "買一輪送一輪",
+    "Mua 1 round tặng 1 round tới 21:30": "買一輪送一輪，至 21:30",
+    "cả bàn mỗi người gọi 1 ly": "全桌每人需點 1 杯"
   },
   "p": {
     "gift": "已選 {a}/{b} 份免費品",

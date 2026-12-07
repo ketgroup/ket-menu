@@ -181,7 +181,9 @@
     "Bạc": "Gümüş",
     "Vàng": "Altın",
     "Kim Cương": "Elmas",
-    "Mua 1 round tặng 1 round": "1 round alana 1 round bedava"
+    "Mua 1 round tặng 1 round": "1 round alana 1 round bedava",
+    "Mua 1 round tặng 1 round tới 21:30": "1 round alana 1 round bedava, 21:30'a kadar",
+    "cả bàn mỗi người gọi 1 ly": "masadaki herkes 1 içecek sipariş eder"
   },
   "p": {
     "gift": "{a}/{b} ücretsiz ürün seçildi",

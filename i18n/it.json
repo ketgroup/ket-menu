@@ -181,7 +181,9 @@
     "Bạc": "Argento",
     "Vàng": "Oro",
     "Kim Cương": "Diamante",
-    "Mua 1 round tặng 1 round": "Compra 1 round e ne ricevi 1 in omaggio"
+    "Mua 1 round tặng 1 round": "Compra 1 round, ricevi 1 round",
+    "Mua 1 round tặng 1 round tới 21:30": "Compra 1 round, ricevi 1 round fino alle 21:30",
+    "cả bàn mỗi người gọi 1 ly": "tutto il tavolo ordina 1 drink a testa"
   },
   "p": {
     "gift": "{a}/{b} articoli gratis scelti",

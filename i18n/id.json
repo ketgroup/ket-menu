@@ -181,7 +181,9 @@
     "Bạc": "Perak",
     "Vàng": "Emas",
     "Kim Cương": "Berlian",
-    "Mua 1 round tặng 1 round": "Beli 1 round gratis 1 round"
+    "Mua 1 round tặng 1 round": "Beli 1 ronde, gratis 1 ronde",
+    "Mua 1 round tặng 1 round tới 21:30": "Beli 1 ronde, gratis 1 ronde sampai 21:30",
+    "cả bàn mỗi người gọi 1 ly": "semua orang di meja memesan 1 minuman"
   },
   "p": {
     "gift": "{a}/{b} item gratis dipilih",
