@@ -8,7 +8,7 @@ window.KET_EVENTS = [
     album: ["img/su-kien/you-re-bartender-k1/01.webp","img/su-kien/you-re-bartender-k1/02.webp","img/su-kien/you-re-bartender-k1/03.webp","img/su-kien/you-re-bartender-k1/04.webp"], icon: "🍸", mau: "#C4622D", rgb: "196,98,45" },
   { thu: [3], ten: "Wednesday Social", quan: "Kết Fai", lich: "Thứ 4 · Bachata, Salsa & Kizomba · Every cocktail = 1 free drink", href: "pre-order-k5.html", venueHref: "k5.html", preorder: true, freeEntry: true,
     album: ["img/su-kien/wednesday-social-k5/01.webp","img/su-kien/wednesday-social-k5/03.webp"], icon: "💃", mau: "#9A5F8C", rgb: "154,95,140" },
-  { thu: [3], ten: "Extra Happy Hour", quan: "Kết High", lich: "Thứ 4 · Từ 21:30 · Buy 1 round get 1 round · DJ anh Minh", href: "k2.html", venueHref: "k2.html",
+  { thu: [3], ten: "Extra Happy Hour", quan: "Kết High", lich: "Thứ 4 · Buy 1 round get 1 round tới 21:30 · DJ anh Minh", href: "k2.html", venueHref: "k2.html",
     album: ["img/su-kien/dj-minh-k2/01.webp","img/su-kien/dj-minh-k2/02.webp","img/su-kien/dj-minh-k2/03.webp","img/su-kien/dj-minh-k2/04.webp","img/su-kien/dj-minh-k2/05.webp","img/su-kien/dj-minh-k2/06.webp"], icon: "🎧", mau: "#6E8B4B", rgb: "110,139,75" },
   { thu: [5], ten: "Ladies Night", quan: "Kết Underground", lich: "Thứ 6 · 19:30 – 22:30 · Buy 1 get 1 for all ladies", href: "k9.html", venueHref: "k9.html",
     album: ["img/su-kien/ladies-night-k9/01.webp","img/su-kien/ladies-night-k9/02.webp","img/su-kien/ladies-night-k9/03.webp","img/su-kien/ladies-night-k9/04.webp","img/su-kien/ladies-night-k9/05.webp","img/su-kien/ladies-night-k9/06.webp"], icon: "💋", mau: "#B4483A", rgb: "180,72,58" },
