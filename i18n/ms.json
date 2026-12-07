@@ -185,7 +185,8 @@
     "Mua 1 round tặng 1 round tới 21:30": "Beli 1 pusingan, percuma 1 pusingan hingga 21:30",
     "cả bàn mỗi người gọi 1 ly": "setiap orang di meja perlu pesan 1 minuman",
     "Hết giờ không tặng thêm": "Selepas waktu tamat tiada tambahan percuma",
-    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Satu tawaran setiap bil: Beli 1 pusingan, percuma 1 pusingan atau diskaun 15%"
+    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Satu tawaran setiap bil: Beli 1 pusingan, percuma 1 pusingan atau diskaun 15%",
+    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "Minuman percuma hanya koktel pilihan tetamu, harga tidak melebihi yang dibeli"
   },
   "p": {
     "gift": "{a}/{b} item percuma dipilih",

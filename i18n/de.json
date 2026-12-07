@@ -185,7 +185,8 @@
     "Mua 1 round tặng 1 round tới 21:30": "1 Round kaufen, 1 Round gratis bis 21:30",
     "cả bàn mỗi người gọi 1 ly": "jeder am Tisch bestellt 1 Drink",
     "Hết giờ không tặng thêm": "Nach Ablauf der Zeit keine weiteren Gratis-Drinks",
-    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Ein Angebot pro Rechnung: 1 Round kaufen, 1 Round gratis oder 15 % Rabatt"
+    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Ein Angebot pro Rechnung: 1 Round kaufen, 1 Round gratis oder 15 % Rabatt",
+    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "Der Gratis-Drink ist ein Cocktail nach Wahl, nicht teurer als der gekaufte"
   },
   "p": {
     "gift": "{a}/{b} Gratisartikel gewählt",

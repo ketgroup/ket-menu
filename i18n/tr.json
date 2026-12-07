@@ -185,7 +185,8 @@
     "Mua 1 round tặng 1 round tới 21:30": "1 round alana 1 round bedava, 21:30'a kadar",
     "cả bàn mỗi người gọi 1 ly": "masadaki herkes 1 içecek sipariş eder",
     "Hết giờ không tặng thêm": "Süre bittikten sonra ek ikram yapılmaz",
-    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Hesap başına tek teklif: 1 round alana 1 round bedava veya %15 indirim"
+    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Hesap başına tek teklif: 1 round alana 1 round bedava veya %15 indirim",
+    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "Hediye içki yalnızca misafirin seçtiği kokteyl, satın alınandan pahalı olamaz"
   },
   "p": {
     "gift": "{a}/{b} ücretsiz ürün seçildi",

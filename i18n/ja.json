@@ -185,7 +185,8 @@
     "Mua 1 round tặng 1 round tới 21:30": "1ラウンド買うと1ラウンドサービス（21:30まで）",
     "cả bàn mỗi người gọi 1 ly": "テーブル全員が1杯ずつ注文",
     "Hết giờ không tặng thêm": "時間終了後の追加サービスはありません",
-    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "1会計につきどちらか1つ：1ラウンド買うと1ラウンドサービスまたは15%割引"
+    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "1会計につきどちらか1つ：1ラウンド買うと1ラウンドサービスまたは15%割引",
+    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "サービスの1杯はカクテルのみ、お客様が選択、購入した杯より高くないもの"
   },
   "p": {
     "gift": "無料アイテム {a}/{b} 選択済み",
