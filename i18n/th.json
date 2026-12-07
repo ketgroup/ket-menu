@@ -175,7 +175,19 @@
     "KET FAI · Thứ 4 Latin dance · Thứ 6 Social Dance Night · Vào cửa miễn phí": "KET FAI · วันพุธ Latin dance · วันศุกร์ Social Dance Night · เข้าฟรี",
     "Giá chưa gồm 5% phí dịch vụ": "ราคายังไม่รวมค่าบริการ 5%",
     "Giá": "ราคา",
-    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "วันพุธ · Latin dance · เข้าฟรี · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger"
+    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "วันพุธ · Latin dance · เข้าฟรี · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger",
+    "Thành viên Kết": "สมาชิก Kết",
+    "thành viên": "สมาชิก",
+    "Thành viên": "สมาชิก",
+    "Bạc": "ซิลเวอร์",
+    "Vàng": "โกลด์",
+    "Kim Cương": "ไดมอนด์",
+    "lên Bạc": "ขึ้นเป็นซิลเวอร์",
+    "lên Vàng": "ขึ้นเป็นโกลด์",
+    "lên Kim Cương": "ขึ้นเป็นไดมอนด์",
+    "vừa có thẻ": "เพิ่งได้บัตร",
+    "Thành viên mới lên hạng": "สมาชิกใหม่",
+    "Mua 1 round tặng 1 round": "ซื้อ 1 round แถม 1 round"
   },
   "p": {
     "gift": "เลือกของฟรีแล้ว {a}/{b}",
