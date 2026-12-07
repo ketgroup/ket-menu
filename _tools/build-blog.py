@@ -27,6 +27,7 @@ LANGS = {
 }
 UI = {
     "vi": dict(
+        rel_h="Bài viết liên quan", dir_h="Chỉ đường tới quán", dir_btn="Chỉ đường Google Maps:",
         home="Menu Kết", blog="Blog", blog_title="Blog Kết – Gợi ý quán cocktail và đồ uống ở Đà Nẵng",
         blog_desc="Bài viết từ Kết Group: gợi ý quán cocktail ở Đà Nẵng, ly signature, sự kiện và cách chọn quán hợp với buổi tối của bạn.",
         blog_h1="Blog Kết", blog_sub="Gợi ý quán cocktail và đồ uống ở Đà Nẵng",
@@ -37,6 +38,7 @@ UI = {
         crumb_home="Trang chủ", footer="Chính sách bảo mật / Privacy Policy", months=None,
     ),
     "en": dict(
+        rel_h="Related articles", dir_h="Get directions", dir_btn="Google Maps directions:",
         home="Kết menu", blog="Blog", blog_title="Kết Blog – Cocktail bars and drinks in Da Nang",
         blog_desc="Notes from Kết Group: cocktail bars in Da Nang, signature drinks, events, and how to pick a bar for the evening.",
         blog_h1="Kết Blog", blog_sub="Cocktail bars and drinks in Da Nang",
@@ -47,6 +49,7 @@ UI = {
         crumb_home="Home", footer="Privacy Policy", months=None,
     ),
     "ko": dict(
+        rel_h="관련 글", dir_h="길찾기", dir_btn="구글 지도 길찾기:",
         home="Kết 메뉴", blog="블로그", blog_title="Kết 블로그 – 다낭 칵테일 바와 음료",
         blog_desc="Kết Group의 글: 다낭 칵테일 바, 시그니처 음료, 이벤트, 저녁 장소를 고르는 방법.",
         blog_h1="Kết 블로그", blog_sub="다낭의 칵테일 바와 음료",
@@ -57,6 +60,7 @@ UI = {
         crumb_home="홈", footer="개인정보 처리방침 / Privacy Policy", months=None,
     ),
     "zh": dict(
+        rel_h="相关文章", dir_h="路线指引", dir_btn="谷歌地图导航：",
         home="Kết 菜单", blog="博客", blog_title="Kết 博客 – 岘港的鸡尾酒吧与饮品",
         blog_desc="Kết Group 的文章：岘港鸡尾酒吧、特色饮品、活动，以及如何选择今晚的酒吧。",
         blog_h1="Kết 博客", blog_sub="岘港的鸡尾酒吧与饮品",
@@ -67,6 +71,7 @@ UI = {
         crumb_home="首页", footer="隐私政策 / Privacy Policy", months=None,
     ),
     "ru": dict(
+        rel_h="Читайте также", dir_h="Как добраться", dir_btn="Маршрут в Google Maps:",
         home="Меню Kết", blog="Блог", blog_title="Блог Kết – коктейль-бары и напитки в Дананге",
         blog_desc="Тексты Kết Group: коктейль-бары в Дананге, авторские напитки, события и как выбрать бар на вечер.",
         blog_h1="Блог Kết", blog_sub="Коктейль-бары и напитки в Дананге",
@@ -79,9 +84,12 @@ UI = {
 }
 
 def rd(p): return pathlib.Path(p).read_text(encoding="utf8")
+import importlib.util as _iu
+_sp = _iu.spec_from_file_location("seo_ap_dung", str(pathlib.Path(__file__).resolve().parent / "seo-ap-dung.py"))
+SEO = _iu.module_from_spec(_sp); _sp.loader.exec_module(SEO)   # quan_ld(k): BarOrPub có tên, địa chỉ, giờ thật
 Q = json.loads(subprocess.check_output(["node", str(ROOT / "_tools" / "lay-quan.js")]))
 V, ORDER, HOT = Q["venues"], Q["order"], Q["hotline"]
-CSS_V = "20261207e"
+CSS_V = "20261207g"
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -138,7 +146,8 @@ def md2html(body, up):
             alt, src, cap = m.group(1), m.group(2), m.group(3)
             w, h = img_size(src)
             wh = ' width="%d" height="%d"' % (w, h) if w else ""
-            out.append('<figure><img src="%s" alt="%s"%s loading="lazy" decoding="async">%s</figure>' % (esc(up + src), esc(alt), wh, ("<figcaption>%s</figcaption>" % esc(cap)) if cap else ""))
+            doc = ' class="bl-doc"' if (w and h and h > w * 1.15) else ""
+            out.append('<figure%s><img src="%s" alt="%s"%s loading="lazy" decoding="async">%s</figure>' % (doc, esc(up + src), esc(alt), wh, ("<figcaption>%s</figcaption>" % esc(cap)) if cap else ""))
             continue
         m = re.match(r"^[-*]\s+(.*)$", t)
         if m: flush_p(); lst.append(m.group(1)); continue
@@ -201,7 +210,7 @@ def head(lang, title, desc, canon_path, og_img, robots, extra=(), og_type="websi
           '<link rel="stylesheet" href="%scss/app.css?v=20261207d">' % "{UP}",
           '<link rel="stylesheet" href="%scss/thien-nhien.css?v=20261207d">' % "{UP}",
           '<link rel="stylesheet" href="%scss/blog.css?v=%s">' % ("{UP}", CSS_V),
-          '<script src="%sjs/i18n.js?v=20261207f"></script>' % "{UP}",
+          '<script src="%sjs/i18n.js?v=20261207i"></script>' % "{UP}",
           '<script>document.documentElement.setAttribute("lang","%s")</script>' % LANGS[lang]["hreflang"]]
     return "\n".join(L)
 
@@ -228,19 +237,45 @@ def shell(lang, up, head_html, inner, draft=False):
             '%s\n<script src="%sjs/app.js?v=20261124a" defer></script>\n</body>\n</html>\n') % (
         LANGS[lang]["hreflang"], head_html.replace("{UP}", up), banner, up, esc(u["home"]), up, lang, esc(u["blog"]), inner, up, esc(u["footer"]), site_nav(up), up)
 
+def maps_url(k):
+    v = V[k]
+    if v.get("maps"): return v["maps"]
+    import urllib.parse
+    return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote_plus("%s %s" % (v["title"], v["address"]))
+
+def chi_duong(lang, qs):
+    """Nút chỉ đường Google Maps tới đúng quán được nhắc trong bài (front matter «quan»)."""
+    if not qs: return ""
+    u = UI[lang]
+    btns = "".join('<a class="bl-btn" href="%s" rel="noopener noreferrer" target="_blank">%s %s – %s</a>' % (
+        esc(maps_url(k)), esc(u["dir_btn"]), esc(V[k]["title"]), esc(V[k]["address"])) for k in qs)
+    return '<section class="bl-cd" aria-labelledby="bl-cd-h"><h2 id="bl-cd-h">%s</h2><div class="bl-nut">%s</div></section>\n' % (esc(u["dir_h"]), btns)
+
+def lien_quan(lang, fm, posts, up):
+    """Danh sách bài liên quan cùng ngôn ngữ (front matter «lien_quan»: các slug)."""
+    slugs = [x.strip() for x in fm.get("lien_quan", "").split(",") if x.strip()]
+    by = {p["fm"]["slug"]: p for p in posts.get(lang, []) if p["st"] == "xuat-ban"}
+    items = [by[x] for x in slugs if x in by]
+    if not items: return ""
+    li = "".join('<li><a href="%s%s/">%s</a></li>' % (up, esc("blog/%s/%s" % (lang, p["fm"]["slug"])), esc(p["fm"]["tieu_de"])) for p in items)
+    return '<nav class="bl-lq" aria-labelledby="bl-lq-h"><h2 id="bl-lq-h">%s</h2><ul>%s</ul></nav>\n' % (esc(UI[lang]["rel_h"]), li)
+
 def og_jpg(slug, rel):
-    """Ảnh OG jpg 1200×630 từ ảnh bài (webp → jpg cho Facebook/Zalo/Google)."""
+    """Ảnh OG jpg 1200×630 từ ảnh bài (webp → jpg cho Facebook/Zalo/Google). Ảnh dọc: đặt giữa nền mờ, không cắt mất nội dung."""
     try:
-        from PIL import Image
+        from PIL import Image, ImageFilter
     except Exception:
         return BASE + rel
     with Image.open(ROOT / rel) as im:
         im = im.convert("RGB"); W, H = 1200, 630
-        r = max(W / im.width, H / im.height); im = im.resize((int(im.width * r + .5), int(im.height * r + .5)))
-        x, y = (im.width - W) // 2, (im.height - H) // 2
-        im = im.crop((x, y, x + W, y + H))
+        r = max(W / im.width, H / im.height); bg = im.resize((int(im.width * r + .5), int(im.height * r + .5)))
+        x, y = (bg.width - W) // 2, (bg.height - H) // 2
+        bg = bg.crop((x, y, x + W, y + H))
+        if im.height > im.width * 1.15:
+            bg = bg.filter(ImageFilter.GaussianBlur(22))
+            fg = im.resize((int(im.width * H / im.height + .5), H)); bg.paste(fg, ((W - fg.width) // 2, 0))
         d = ROOT / "blog" / "img"; d.mkdir(parents=True, exist_ok=True)
-        im.save(d / (slug + ".jpg"), quality=84)
+        bg.save(d / (slug + ".jpg"), quality=82)
     return BASE + "blog/img/%s.jpg" % slug
 
 def main():
@@ -286,11 +321,15 @@ def main():
             pubg_ = {l: q for l, q in by_group[fm.get("nhom") or (lg + ":" + fm["slug"])].items() if q["st"] == "xuat-ban"}
             grp = {l: q["path"] for l, q in pubg_.items()}
             extra = hreflangs(grp, lg, group_default(pubg_)) if (not draft and grp) else []
-            art = {"@context": "https://schema.org", "@type": "Article", "headline": fm["tieu_de"], "description": fm["mo_ta"],
+            art = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": fm["tieu_de"], "description": fm["mo_ta"],
                    "image": [og], "datePublished": fm["ngay"], "dateModified": fm.get("cap_nhat", fm["ngay"]), "inLanguage": LANGS[lg]["hreflang"],
                    "author": {"@type": "Organization", "name": SITE, "url": BASE}, "publisher": {"@type": "Organization", "name": SITE, "url": BASE, "logo": {"@type": "ImageObject", "url": BASE + "img/logos/ket-logo-mau.png"}},
                    "mainEntityOfPage": {"@type": "WebPage", "@id": BASE + canon}}
             if fm.get("tu_khoa"): art["keywords"] = fm["tu_khoa"]
+            qs = [x.strip() for x in fm.get("quan", "").split(",") if x.strip() in V]
+            art["url"] = BASE + canon
+            art["wordCount"] = len(re.findall(r"\w+", re.sub(r"[#*\[\]()!]", " ", p["body"])))
+            if qs: art["about"] = [SEO.quan_ld(k) for k in qs]
             bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": u["crumb_home"], "item": BASE},
                 {"@type": "ListItem", "position": 2, "name": u["blog"], "item": BASE + "blog/%s/" % lg},
@@ -304,7 +343,7 @@ def main():
             meta = '<p class="bl-ngay">%s %s</p>' % (esc(u["published"]), esc(fm["ngay"].split("-")[2] + "/" + fm["ngay"].split("-")[1] + "/" + fm["ngay"].split("-")[0]))
             # đặt dòng ngày ngay sau H1
             html_body = html_body.replace("</h1>", "</h1>\n" + meta, 1)
-            inner = '<article class="bl-bai">\n%s\n</article>\n%s' % (html_body, cta(lg, up))
+            inner = '<article class="bl-bai">\n%s\n</article>\n%s%s%s' % (html_body, chi_duong(lg, qs), lien_quan(lg, fm, posts, up), cta(lg, up))
             outp = ROOT / p["path"]; outp.mkdir(parents=True, exist_ok=True)
             (outp / "index.html").write_text(shell(lg, up, hd, inner, draft), encoding="utf8")
 
