@@ -175,7 +175,10 @@
     "KET FAI · Thứ 4 Latin dance · Thứ 6 Social Dance Night · Vào cửa miễn phí": "KET FAI · Mercredi Latin dance · Vendredi Social Dance Night · Entrée gratuite",
     "Giá chưa gồm 5% phí dịch vụ": "Prix hors frais de service de 5 %",
     "Giá": "Prix",
-    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "Mercredi · Latin dance · Entrée gratuite · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger"
+    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "Mercredi · Latin dance · Entrée gratuite · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger",
+    "Mua 1 round tặng 1 round": "1 round acheté = 1 round offert",
+    "Mua 1 round tặng 1 round tới 21:30": "1 round acheté = 1 round offert jusqu'à 21:30",
+    "cả bàn mỗi người gọi 1 ly": "toute la table commande 1 verre chacun"
   },
   "p": {
     "gift": "{a}/{b} articles offerts choisis",

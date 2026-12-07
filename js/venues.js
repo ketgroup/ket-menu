@@ -23,7 +23,7 @@ window.KET_VENUES = {
     hoursEn: ["Doors open 7:00 PM", "Drinks 7:30 PM – 2:30 AM"],
     priceNote: "Giá chưa gồm 5% phí dịch vụ",
     promos: [
-      "Happy Hour · Mỗi ngày 19:30–20:30 · Buy 1 round get 1 round",
+      "Happy Hour · Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly",
       "Thứ 3 · You are bartender · Vào quầy tự pha, giảm 50% ly đó",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
@@ -47,8 +47,8 @@ window.KET_VENUES = {
     hoursEn: ["Doors open 7:00 PM", "Drinks 7:30 PM – 2:30 AM"],
     priceNote: "Giá chưa gồm 5% phí dịch vụ",
     promos: [
-      "Happy Hour · Mỗi ngày 19:30–20:30 · Buy 1 round get 1 round",
-      "Thứ 4 · Extra Happy Hour · Mua 1 tặng 1 tới 21:30 · DJ Minh",
+      "Happy Hour · Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly",
+      "Thứ 4 · Extra Happy Hour · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ Minh",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
     address: "Tầng 3, 200 Bạch Đằng, Hải Châu, Đà Nẵng",
@@ -71,10 +71,10 @@ window.KET_VENUES = {
     hoursEn: ["Kitchen & Coffee 4:00 – 10:30 PM (last order 10:30 PM)", "Cocktails 7:00 PM – 2:30 AM"],
     priceNote: "Giá chưa gồm 5% phí dịch vụ",
     promos: [
-      "Happy Hour · Mỗi ngày 19:30–20:30 · Buy 1 round get 1 round",
+      "Happy Hour · Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly",
       "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang",
       "Thứ 6 · Social Dance Night · Vào cửa miễn phí",
-      "Chủ nhật · Extra Happy Hour · Mua 1 tặng 1 tới 21:30 · DJ Minh",
+      "Chủ nhật · Extra Happy Hour · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ Minh",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
     address: "138 Đỗ Bá, An Thượng, Đà Nẵng",
@@ -97,9 +97,9 @@ window.KET_VENUES = {
     hoursEn: ["Doors open 7:00 PM", "Drinks 7:30 PM – 2:30 AM"],
     priceNote: "Giá chưa gồm 5% phí dịch vụ",
     promos: [
-      "Happy Hour · Mỗi ngày 19:30–20:30 · Buy 1 round get 1 round",
+      "Happy Hour · Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly",
       "Thứ 6 · Ladies night · Mua 1 tặng 1 cocktail · DJ Minh",
-      "Thứ 7 · Extra Happy Hour · Mua 1 tặng 1 tới 21:30 · DJ Minh",
+      "Thứ 7 · Extra Happy Hour · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ Minh",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
     address: "106 Bạch Đằng – 04 Hùng Vương, Hải Châu",
