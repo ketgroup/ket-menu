@@ -136,7 +136,7 @@
         '<svg class="vil-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>' +
         "</a></div>";
     }
-    if (hasPhone || v.tripadvisor || hasAddress) {
+    if (hasPhone || v.tripadvisor || hasAddress || v.maps || v.reviewUrl) {
       parts += '<div class="venue-info-actions">';
       if (hasPhone) {
         parts +=
@@ -145,6 +145,19 @@
           '">Gọi ' +
           escapeHtml(v.phoneDisplay) +
           "</a>";
+      }
+      if (v.maps || hasAddress) {
+        var mapsBtn = v.maps || window.KET_mapsUrl(v.address);
+        parts +=
+          '<a class="ios-btn ios-btn--tinted ios-btn--maps" href="' +
+          escapeHtml(mapsBtn) +
+          '" target="_blank" rel="noopener noreferrer"><span>Xem trên Google Maps</span></a>';
+      }
+      if (v.reviewUrl) {
+        parts +=
+          '<a class="ios-btn ios-btn--tinted ios-btn--review" href="' +
+          escapeHtml(v.reviewUrl) +
+          '" target="_blank" rel="noopener noreferrer"><span>Viết đánh giá</span></a>';
       }
       if (v.tripadvisor) {
         parts +=
