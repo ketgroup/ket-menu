@@ -1,0 +1,10 @@
+# Web menu Kết. Lưu ý: robots.txt chỉ có tác dụng khi nằm ở GỐC tên miền.
+# Trên ketgroup.github.io/ket-menu/ (trang dự án GitHub Pages) file này không phải gốc tên miền nên công cụ tìm kiếm bỏ qua;
+# các trang nội bộ đã có thẻ noindex riêng. Khi dùng tên miền riêng thì file này có hiệu lực.
+User-agent: *
+Allow: /
+Disallow: /up-anh/
+Disallow: /data/
+Disallow: /experience/
+
+Sitemap: https://ketgroup.github.io/ket-menu/sitemap.xml
