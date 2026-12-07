@@ -7,6 +7,7 @@ ngay: 2026-12-07
 trang_thai: xuat-ban
 anh: img/su-kien/happy-hour-4quan/18.webp
 anh_alt: Night-time at a Kết bar in Da Nang, warm light and the counter
+x_default: en
 nhom: cho-di-choi-toi-da-nang
 ---
 

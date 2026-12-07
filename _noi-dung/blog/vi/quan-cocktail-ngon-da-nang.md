@@ -7,6 +7,7 @@ ngay: 2026-12-07
 trang_thai: xuat-ban
 anh: img/su-kien/happy-hour-4quan/01.webp
 anh_alt: Không gian quầy bar và chỗ ngồi tại một quán Kết ở Đà Nẵng
+x_default: en
 nhom: quan-cocktail-ngon-da-nang
 ---
 
