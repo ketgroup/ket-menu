@@ -11,7 +11,7 @@
     "Về trang chủ": "Terug naar home",
     "Về Kết": "Over ons",
     "Ứng tuyển": "Vacatures",
-    "Thành viên": "Leden",
+    "Thành viên": "Lid",
     "Blog": "Blog",
     "Giờ mở cửa": "Openingstijden",
     "Địa chỉ": "Adres",
@@ -175,7 +175,13 @@
     "KET FAI · Thứ 4 Latin dance · Thứ 6 Social Dance Night · Vào cửa miễn phí": "KET FAI · Woensdag Latin dance · Vrijdag Social Dance Night · Gratis toegang",
     "Giá chưa gồm 5% phí dịch vụ": "Prijzen exclusief 5% servicekosten",
     "Giá": "Prijs",
-    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "Woensdag · Latin dance · Gratis toegang · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger"
+    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "Woensdag · Latin dance · Gratis toegang · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger",
+    "Thành viên Kết": "Kết-leden",
+    "thành viên": "leden",
+    "Bạc": "Zilver",
+    "Vàng": "Goud",
+    "Kim Cương": "Diamant",
+    "Mua 1 round tặng 1 round": "Koop 1 round, krijg 1 round gratis"
   },
   "p": {
     "gift": "{a}/{b} gratis items gekozen",

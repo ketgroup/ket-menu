@@ -354,3 +354,45 @@ html.alb-mo, html.alb-mo body { overflow: hidden; }
   .ios-tab-bar--site { padding-left: 1px; padding-right: 1px; }
   .ios-tab-bar--site .tab-item { font-size: 9px; padding-left: 0; padding-right: 0; letter-spacing: 0; }
 }
+
+/* Khối Thành viên Kết (số liệu công khai) — 07/12/2026 */
+.tv-cong-khai {
+  margin-top: 28px;
+  padding: 20px 16px 16px;
+  border-radius: 24px;
+  background: var(--giay);
+  border: 1px solid rgba(120, 104, 60, .14);
+  box-shadow: var(--bong);
+  text-align: center;
+}
+.tv-cong-khai h2 { margin-bottom: 8px; }
+.tv-ck-tong { margin: 0 0 16px; font: 600 15px/1.3 var(--font-ui); color: var(--muc-2); }
+.tv-ck-tong strong {
+  display: block;
+  margin-bottom: 2px;
+  font: 700 36px/1.1 var(--brand-serif);
+  color: var(--olive-dam);
+}
+.tv-ck-hang {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.tv-ck-hang li {
+  padding: 10px 4px 8px;
+  border-radius: 14px;
+  background: var(--kem);
+  color: var(--muc-2);
+  font: 600 11px/1.2 var(--font-ui);
+}
+.tv-ck-hang b {
+  display: block;
+  margin-top: 4px;
+  font: 700 18px/1.1 var(--brand-serif);
+  color: var(--muc);
+}
+.tv-ck-hang li[data-hang="vang"] b { color: #b8860b; }
+.tv-ck-hang li[data-hang="kim_cuong"] b { color: #3d6f99; }

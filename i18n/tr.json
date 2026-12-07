@@ -11,7 +11,7 @@
     "Về trang chủ": "Ana sayfaya dön",
     "Về Kết": "Hakkımızda",
     "Ứng tuyển": "Kariyer",
-    "Thành viên": "Üyelik",
+    "Thành viên": "Üye",
     "Blog": "Blog",
     "Giờ mở cửa": "Çalışma saatleri",
     "Địa chỉ": "Adres",
@@ -175,7 +175,13 @@
     "KET FAI · Thứ 4 Latin dance · Thứ 6 Social Dance Night · Vào cửa miễn phí": "KET FAI · Çarşamba Latin dance · Cuma Social Dance Night · Ücretsiz giriş",
     "Giá chưa gồm 5% phí dịch vụ": "Fiyatlara %5 servis ücreti dahil değildir",
     "Giá": "Fiyat",
-    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "Çarşamba · Latin dance · Ücretsiz giriş · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger"
+    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "Çarşamba · Latin dance · Ücretsiz giriş · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger",
+    "Thành viên Kết": "Kết üyeleri",
+    "thành viên": "üye",
+    "Bạc": "Gümüş",
+    "Vàng": "Altın",
+    "Kim Cương": "Elmas",
+    "Mua 1 round tặng 1 round": "1 round alana 1 round bedava"
   },
   "p": {
     "gift": "{a}/{b} ücretsiz ürün seçildi",

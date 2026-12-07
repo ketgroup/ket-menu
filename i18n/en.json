@@ -11,7 +11,7 @@
     "Về trang chủ": "Back to home",
     "Về Kết": "About",
     "Ứng tuyển": "Careers",
-    "Thành viên": "Members",
+    "Thành viên": "Member",
     "Blog": "Blog",
     "Giờ mở cửa": "Opening hours",
     "Địa chỉ": "Address",
@@ -182,7 +182,13 @@
     "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "Wed · Latin dance · Free entry · Buy 1 cocktail, get 1 glass of wine free",
     "Mua 1 cocktail tặng 1 ly vang": "Buy 1 cocktail, get 1 glass of wine free",
     "106 Bạch Đằng – 04 Hùng Vương, Hải Châu": "106 Bach Dang – 04 Hung Vuong, Hai Chau",
-    "19:30 – 02:30": "19:30 – 02:30"
+    "19:30 – 02:30": "19:30 – 02:30",
+    "Thành viên Kết": "Kết Members",
+    "thành viên": "members",
+    "Bạc": "Silver",
+    "Vàng": "Gold",
+    "Kim Cương": "Diamond",
+    "Mua 1 round tặng 1 round": "Buy 1 round get 1 round"
   },
   "p": {
     "gift": "{a}/{b} free items chosen",
