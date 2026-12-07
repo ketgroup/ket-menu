@@ -19,9 +19,9 @@ SITE = "Kết Group"
 DEFAULT = "vi"
 LANGS = {
     "vi": dict(hreflang="vi", og="vi_VN"),
-    "en": dict(hreflang="en", og="en_US"),   # chưa viết bài — đã dựng sẵn cấu trúc
+    "en": dict(hreflang="en", og="en_US"),
     "ko": dict(hreflang="ko", og="ko_KR"),
-    "zh": dict(hreflang="zh", og="zh_CN"),
+    "zh": dict(hreflang="zh-Hans", og="zh_CN"),
     "ru": dict(hreflang="ru", og="ru_RU"),
     "hi": dict(hreflang="hi", og="hi_IN"),
 }
@@ -36,12 +36,52 @@ UI = {
         cta_menu="Xem menu", cta_call="Gọi đặt bàn", cta_zalo="Nhắn Zalo đặt bàn", hours="Giờ", addr="Địa chỉ",
         crumb_home="Trang chủ", footer="Chính sách bảo mật / Privacy Policy", months=None,
     ),
+    "en": dict(
+        home="Kết menu", blog="Blog", blog_title="Kết Blog – Cocktail bars and drinks in Da Nang",
+        blog_desc="Notes from Kết Group: cocktail bars in Da Nang, signature drinks, events, and how to pick a bar for the evening.",
+        blog_h1="Kết Blog", blog_sub="Cocktail bars and drinks in Da Nang",
+        empty="The first articles will be published soon. In the meantime, take a look at the menus of the four Kết bars.",
+        read="Read", draft="DRAFT – not published", published="Published",
+        cta_h="See the menu and book a table", cta_p="Choose a bar, see the menu and opening hours. Book by hotline or Zalo (same number). Prices do not include a 5% service charge.",
+        cta_menu="Menu", cta_call="Call to book", cta_zalo="Book on Zalo", hours="Hours", addr="Address",
+        crumb_home="Home", footer="Privacy Policy", months=None,
+    ),
+    "ko": dict(
+        home="Kết 메뉴", blog="블로그", blog_title="Kết 블로그 – 다낭 칵테일 바와 음료",
+        blog_desc="Kết Group의 글: 다낭 칵테일 바, 시그니처 음료, 이벤트, 저녁 장소를 고르는 방법.",
+        blog_h1="Kết 블로그", blog_sub="다낭의 칵테일 바와 음료",
+        empty="첫 글이 곧 올라옵니다. 그동안 네 곳의 Kết 바 메뉴를 먼저 보시면 됩니다.",
+        read="읽기", draft="초안 – 아직 공개되지 않음", published="게시일",
+        cta_h="메뉴 보기 및 예약", cta_p="바를 고르고 메뉴와 영업시간을 확인하세요. 핫라인 또는 Zalo(같은 번호)로 예약할 수 있습니다. 가격에는 5% 서비스 요금이 포함되지 않습니다.",
+        cta_menu="메뉴", cta_call="전화 예약", cta_zalo="Zalo로 예약", hours="영업시간", addr="주소",
+        crumb_home="홈", footer="개인정보 처리방침 / Privacy Policy", months=None,
+    ),
+    "zh": dict(
+        home="Kết 菜单", blog="博客", blog_title="Kết 博客 – 岘港的鸡尾酒吧与饮品",
+        blog_desc="Kết Group 的文章：岘港鸡尾酒吧、特色饮品、活动，以及如何选择今晚的酒吧。",
+        blog_h1="Kết 博客", blog_sub="岘港的鸡尾酒吧与饮品",
+        empty="第一批文章即将发布。在此之前，欢迎先查看四家 Kết 的菜单。",
+        read="阅读", draft="草稿 – 尚未公开", published="发布日期",
+        cta_h="查看菜单并订位", cta_p="选择店铺，查看菜单和营业时间。可通过热线或 Zalo（同一号码）订位。价格不含 5% 服务费。",
+        cta_menu="菜单", cta_call="电话订位", cta_zalo="用 Zalo 订位", hours="时间", addr="地址",
+        crumb_home="首页", footer="隐私政策 / Privacy Policy", months=None,
+    ),
+    "ru": dict(
+        home="Меню Kết", blog="Блог", blog_title="Блог Kết – коктейль-бары и напитки в Дананге",
+        blog_desc="Тексты Kết Group: коктейль-бары в Дананге, авторские напитки, события и как выбрать бар на вечер.",
+        blog_h1="Блог Kết", blog_sub="Коктейль-бары и напитки в Дананге",
+        empty="Первые статьи скоро появятся. Пока можно посмотреть меню четырёх баров Kết.",
+        read="Читать", draft="ЧЕРНОВИК – ещё не опубликовано", published="Дата публикации",
+        cta_h="Меню и бронь стола", cta_p="Выберите бар, посмотрите меню и часы работы. Бронь по горячей линии или в Zalo (тот же номер). Цены указаны без сервисного сбора 5%.",
+        cta_menu="Меню", cta_call="Позвонить", cta_zalo="Забронировать в Zalo", hours="Часы", addr="Адрес",
+        crumb_home="Главная", footer="Политика конфиденциальности / Privacy Policy", months=None,
+    ),
 }
 
 def rd(p): return pathlib.Path(p).read_text(encoding="utf8")
 Q = json.loads(subprocess.check_output(["node", str(ROOT / "_tools" / "lay-quan.js")]))
 V, ORDER, HOT = Q["venues"], Q["order"], Q["hotline"]
-CSS_V = "20261207d"
+CSS_V = "20261207e"
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -107,14 +147,36 @@ def md2html(body, up):
     return "\n".join(out), h1
 
 # ——— Dựng trang ———
-def hreflangs(group_posts, cur):
+def group_default(pubg):
+    """Ngôn ngữ x-default của nhóm: front matter x_default (vd en cho bài khách du lịch), mặc định vi."""
+    for lg in sorted(pubg):
+        d = pubg[lg]["fm"].get("x_default")
+        if d and d in pubg: return d
+    return DEFAULT if DEFAULT in pubg else None
+
+def hreflangs(group_posts, cur, xdef=None):
     L = []
-    if len(group_posts) > 1 or True:
-        for lg, p in sorted(group_posts.items()):
-            L.append('<link rel="alternate" hreflang="%s" href="%s">' % (LANGS[lg]["hreflang"], BASE + p))
-        if DEFAULT in group_posts:
-            L.append('<link rel="alternate" hreflang="x-default" href="%s">' % (BASE + group_posts[DEFAULT]))
+    for lg, p in sorted(group_posts.items()):
+        L.append('<link rel="alternate" hreflang="%s" href="%s">' % (LANGS[lg]["hreflang"], BASE + p))
+    if xdef and xdef in group_posts:
+        L.append('<link rel="alternate" hreflang="x-default" href="%s">' % (BASE + group_posts[xdef]))
     return L
+
+def faq_from_body(body):
+    """Mục cuối (## ...) có từ 2 câu ### trở lên → danh sách (câu hỏi, trả lời) cho FAQPage."""
+    secs = re.split(r"^##\s+", body, flags=re.M)
+    if len(secs) < 2: return []
+    last = secs[-1]
+    parts = re.split(r"^###\s+", last, flags=re.M)[1:]
+    out = []
+    for blk in parts:
+        lines = blk.strip().splitlines()
+        q = lines[0].strip()
+        a = " ".join(x.strip() for x in lines[1:] if x.strip())
+        a = re.sub(r"\*\*(.+?)\*\*", r"\1", a)
+        a = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", a)
+        if q and a: out.append((q, a))
+    return out if len(out) >= 2 else []
 
 def head(lang, title, desc, canon_path, og_img, robots, extra=(), og_type="website"):
     u = UI[lang]
@@ -133,11 +195,14 @@ def head(lang, title, desc, canon_path, og_img, robots, extra=(), og_type="websi
           '<meta name="twitter:description" content="%s">' % esc(desc), '<meta name="twitter:image" content="%s">' % og_img]
     L += list(extra)
     L += ['<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
-          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap&subset=vietnamese">',
+          ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap&subset=vietnamese,cyrillic,latin">'
+           + ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap">' if lang=='ko' else '')
+           + ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700&display=swap">' if lang=='zh' else '')),
           '<link rel="stylesheet" href="%scss/app.css?v=20261207d">' % "{UP}",
           '<link rel="stylesheet" href="%scss/thien-nhien.css?v=20261207d">' % "{UP}",
           '<link rel="stylesheet" href="%scss/blog.css?v=%s">' % ("{UP}", CSS_V),
-          '<script src="%sjs/i18n.js?v=20261207d"></script>' % "{UP}"]
+          '<script src="%sjs/i18n.js?v=20261207d"></script>' % "{UP}",
+          '<script>document.documentElement.setAttribute("lang","%s")</script>' % LANGS[lang]["hreflang"]]
     return "\n".join(L)
 
 def ld(obj): return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -161,7 +226,7 @@ def shell(lang, up, head_html, inner, draft=False):
             '<main class="bl-main">\n%s\n</main>\n'
             '<footer class="bl-foot"><a href="%sprivacy.html">%s</a></footer>\n'
             '%s\n<script src="%sjs/app.js?v=20261124a" defer></script>\n</body>\n</html>\n') % (
-        lang, head_html.replace("{UP}", up), banner, up, esc(u["home"]), up, lang, esc(u["blog"]), inner, up, esc(u["footer"]), site_nav(up), up)
+        LANGS[lang]["hreflang"], head_html.replace("{UP}", up), banner, up, esc(u["home"]), up, lang, esc(u["blog"]), inner, up, esc(u["footer"]), site_nav(up), up)
 
 def og_jpg(slug, rel):
     """Ảnh OG jpg 1200×630 từ ảnh bài (webp → jpg cho Facebook/Zalo/Google)."""
@@ -218,8 +283,9 @@ def main():
             html_body, h1 = md2html(p["body"], up)
             og = og_jpg(fm["slug"], fm["anh"])
             canon = p["path"]; draft = p["st"] != "xuat-ban"
-            grp = {l: q["path"] for l, q in by_group[fm.get("nhom") or (lg + ":" + fm["slug"])].items() if q["st"] == "xuat-ban"}
-            extra = hreflangs(grp, lg) if (not draft and grp) else []
+            pubg_ = {l: q for l, q in by_group[fm.get("nhom") or (lg + ":" + fm["slug"])].items() if q["st"] == "xuat-ban"}
+            grp = {l: q["path"] for l, q in pubg_.items()}
+            extra = hreflangs(grp, lg, group_default(pubg_)) if (not draft and grp) else []
             art = {"@context": "https://schema.org", "@type": "Article", "headline": fm["tieu_de"], "description": fm["mo_ta"],
                    "image": [og], "datePublished": fm["ngay"], "dateModified": fm.get("cap_nhat", fm["ngay"]), "inLanguage": LANGS[lg]["hreflang"],
                    "author": {"@type": "Organization", "name": SITE, "url": BASE}, "publisher": {"@type": "Organization", "name": SITE, "url": BASE, "logo": {"@type": "ImageObject", "url": BASE + "img/logos/ket-logo-mau.png"}},
@@ -230,6 +296,10 @@ def main():
                 {"@type": "ListItem", "position": 2, "name": u["blog"], "item": BASE + "blog/%s/" % lg},
                 {"@type": "ListItem", "position": 3, "name": fm["tieu_de"], "item": BASE + canon}]}
             extra += [ld(art), ld(bc)]
+            fq = faq_from_body(p["body"])
+            if fq:
+                extra.append(ld({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": LANGS[lg]["hreflang"],
+                                 "mainEntity": [{"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q_, a_ in fq]}))
             hd = head(lg, fm["tieu_de"], fm["mo_ta"], canon, og, "noindex,nofollow" if draft else None, extra, "article")
             meta = '<p class="bl-ngay">%s %s</p>' % (esc(u["published"]), esc(fm["ngay"].split("-")[2] + "/" + fm["ngay"].split("-")[1] + "/" + fm["ngay"].split("-")[0]))
             # đặt dòng ngày ngay sau H1
@@ -285,7 +355,8 @@ def main():
         pubg = {l: q for l, q in grp.items() if q["st"] == "xuat-ban"}
         for l, q in sorted(pubg.items()):
             alts = [(LANGS[x]["hreflang"], BASE + y["path"]) for x, y in sorted(pubg.items())]
-            if DEFAULT in pubg: alts.append(("x-default", BASE + pubg[DEFAULT]["path"]))
+            xd = group_default(pubg)
+            if xd: alts.append(("x-default", BASE + pubg[xd]["path"]))
             urls.append((BASE + q["path"], q["fm"].get("cap_nhat", q["fm"]["ngay"]), alts if len(pubg) > 1 else []))
     X = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for loc, lm, alts in urls:
