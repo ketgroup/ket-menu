@@ -201,7 +201,7 @@ def head(lang, title, desc, canon_path, og_img, robots, extra=(), og_type="websi
           '<link rel="stylesheet" href="%scss/app.css?v=20261207d">' % "{UP}",
           '<link rel="stylesheet" href="%scss/thien-nhien.css?v=20261207d">' % "{UP}",
           '<link rel="stylesheet" href="%scss/blog.css?v=%s">' % ("{UP}", CSS_V),
-          '<script src="%sjs/i18n.js?v=20261207d"></script>' % "{UP}",
+          '<script src="%sjs/i18n.js?v=20261207f"></script>' % "{UP}",
           '<script>document.documentElement.setAttribute("lang","%s")</script>' % LANGS[lang]["hreflang"]]
     return "\n".join(L)
 

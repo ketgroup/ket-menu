@@ -7,6 +7,7 @@ ngay: 2026-12-07
 trang_thai: xuat-ban
 anh: img/su-kien/happy-hour-4quan/18.webp
 anh_alt: Buổi tối tại một quán Kết ở Đà Nẵng, ánh sáng ấm và quầy bar
+x_default: en
 nhom: cho-di-choi-toi-da-nang
 ---
 

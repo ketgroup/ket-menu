@@ -7,6 +7,7 @@ ngay: 2026-12-07
 trang_thai: xuat-ban
 anh: img/su-kien/happy-hour-4quan/13.webp
 anh_alt: Một ly cocktail signature màu xanh lá tại quầy bar Kết
+x_default: en
 nhom: cocktail-signature-da-nang
 ---
 
