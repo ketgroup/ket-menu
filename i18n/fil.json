@@ -183,7 +183,9 @@
     "Kim Cương": "Diamond",
     "Mua 1 round tặng 1 round": "Bumili ng 1 round, libre ang 1 round",
     "Mua 1 round tặng 1 round tới 21:30": "Bumili ng 1 round, libre ang 1 round hanggang 21:30",
-    "cả bàn mỗi người gọi 1 ly": "bawat isa sa mesa ay mag-order ng 1 inumin"
+    "cả bàn mỗi người gọi 1 ly": "bawat isa sa mesa ay mag-order ng 1 inumin",
+    "Hết giờ không tặng thêm": "Pagkatapos ng oras, wala nang dagdag na libre",
+    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Isang promo kada bill: Bumili ng 1 round, libre ang 1 round o 15% diskwento"
   },
   "p": {
     "gift": "{a}/{b} libreng item ang napili",
