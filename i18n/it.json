@@ -183,7 +183,9 @@
     "Kim Cương": "Diamante",
     "Mua 1 round tặng 1 round": "Compra 1 round, ricevi 1 round",
     "Mua 1 round tặng 1 round tới 21:30": "Compra 1 round, ricevi 1 round fino alle 21:30",
-    "cả bàn mỗi người gọi 1 ly": "tutto il tavolo ordina 1 drink a testa"
+    "cả bàn mỗi người gọi 1 ly": "tutto il tavolo ordina 1 drink a testa",
+    "Hết giờ không tặng thêm": "Finito l'orario non si offrono altri giri",
+    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Una sola offerta per conto: Compra 1 round, ricevi 1 round o sconto del 15%"
   },
   "p": {
     "gift": "{a}/{b} articoli gratis scelti",
