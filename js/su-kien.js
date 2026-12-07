@@ -8,17 +8,17 @@ window.KET_EVENTS = [
     album: ["img/su-kien/you-re-bartender-k1/01.webp","img/su-kien/you-re-bartender-k1/02.webp","img/su-kien/you-re-bartender-k1/03.webp","img/su-kien/you-re-bartender-k1/04.webp"], icon: "🍸", mau: "#C4622D", rgb: "196,98,45" },
   { thu: [3], ten: "Wednesday Social", quan: "Kết Fai", lich: "Thứ 4 · Bachata, Salsa & Kizomba · Every cocktail = 1 free drink", href: "pre-order-k5.html", venueHref: "k5.html", preorder: true, freeEntry: true,
     album: ["img/su-kien/wednesday-social-k5/01.webp","img/su-kien/wednesday-social-k5/03.webp"], icon: "💃", mau: "#9A5F8C", rgb: "154,95,140" },
-  { thu: [3], ten: "Extra Happy Hour", quan: "Kết High", lich: "Thứ 4 · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ anh Minh", href: "k2.html", venueHref: "k2.html",
+  { thu: [3], luat: "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%", ten: "Extra Happy Hour", quan: "Kết High", lich: "Thứ 4 · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ anh Minh", href: "k2.html", venueHref: "k2.html",
     album: ["img/su-kien/dj-minh-k2/01.webp","img/su-kien/dj-minh-k2/02.webp","img/su-kien/dj-minh-k2/03.webp","img/su-kien/dj-minh-k2/04.webp","img/su-kien/dj-minh-k2/05.webp","img/su-kien/dj-minh-k2/06.webp"], icon: "🎧", mau: "#6E8B4B", rgb: "110,139,75" },
   { thu: [5], ten: "Ladies Night", quan: "Kết Underground", lich: "Thứ 6 · 19:30 – 22:30 · Buy 1 get 1 for all ladies", href: "k9.html", venueHref: "k9.html",
     album: ["img/su-kien/ladies-night-k9/01.webp","img/su-kien/ladies-night-k9/02.webp","img/su-kien/ladies-night-k9/03.webp","img/su-kien/ladies-night-k9/04.webp","img/su-kien/ladies-night-k9/05.webp","img/su-kien/ladies-night-k9/06.webp"], icon: "💋", mau: "#B4483A", rgb: "180,72,58" },
   { thu: [5], ten: "Friday Sensual Night", quan: "Kết Fai", lich: "Thứ 6 · 21:30 – 23:30 · Bachata & Zouk", href: "pre-order-k5.html", venueHref: "k5.html", preorder: true, freeEntry: true,
     album: ["img/su-kien/friday-sensual-k5/01.webp","img/su-kien/friday-sensual-k5/02.webp","img/su-kien/friday-sensual-k5/03.webp","img/su-kien/friday-sensual-k5/04.webp"], icon: "🌙", mau: "#9A5F8C", rgb: "154,95,140" },
-  { thu: [6], ten: "Extra Happy Hour", quan: "Kết Underground", lich: "Thứ 7 · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ", href: "k9.html", venueHref: "k9.html",
+  { thu: [6], luat: "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%", ten: "Extra Happy Hour", quan: "Kết Underground", lich: "Thứ 7 · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ", href: "k9.html", venueHref: "k9.html",
     album: ["img/su-kien/dj-k9-thu7/01.webp","img/su-kien/dj-k9-thu7/02.webp","img/su-kien/dj-k9-thu7/03.webp","img/su-kien/dj-k9-thu7/04.webp","img/su-kien/dj-k9-thu7/05.webp"], icon: "🎧", mau: "#B4483A", rgb: "180,72,58" },
-  { thu: "moi", ten: "Happy Hour", quan: "Cả 4 quán", lich: "Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly", href: "#venue-list-home-wrap", venueHref: "./",
+  { thu: "moi", luat: "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%", ten: "Happy Hour", quan: "Cả 4 quán", lich: "Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly", href: "#venue-list-home-wrap", venueHref: "./",
     album: ["img/su-kien/happy-hour-4quan/01.webp","img/su-kien/happy-hour-4quan/02.webp","img/su-kien/happy-hour-4quan/03.webp","img/su-kien/happy-hour-4quan/04.webp","img/su-kien/happy-hour-4quan/05.webp","img/su-kien/happy-hour-4quan/06.webp","img/su-kien/happy-hour-4quan/07.webp","img/su-kien/happy-hour-4quan/08.webp","img/su-kien/happy-hour-4quan/09.webp","img/su-kien/happy-hour-4quan/11.webp","img/su-kien/happy-hour-4quan/12.webp","img/su-kien/happy-hour-4quan/13.webp","img/su-kien/happy-hour-4quan/14.webp","img/su-kien/happy-hour-4quan/15.webp","img/su-kien/happy-hour-4quan/16.webp","img/su-kien/happy-hour-4quan/17.webp","img/su-kien/happy-hour-4quan/18.webp","img/su-kien/happy-hour-4quan/19.webp","img/su-kien/happy-hour-4quan/20.webp","img/su-kien/happy-hour-4quan/22.webp","img/su-kien/happy-hour-4quan/23.webp","img/su-kien/happy-hour-4quan/24.webp","img/su-kien/happy-hour-4quan/25.webp","img/su-kien/happy-hour-4quan/26.webp","img/su-kien/happy-hour-4quan/27.webp","img/su-kien/happy-hour-4quan/28.webp","img/su-kien/happy-hour-4quan/29.webp","img/su-kien/happy-hour-4quan/30.webp","img/su-kien/happy-hour-4quan/31.webp","img/su-kien/happy-hour-4quan/32.webp","img/su-kien/happy-hour-4quan/33.webp","img/su-kien/happy-hour-4quan/34.webp","img/su-kien/happy-hour-4quan/35.webp","img/su-kien/happy-hour-4quan/36.webp"], icon: "🥂", mau: "#5B7A37", rgb: "91,122,55" },
-  { thu: [0], ten: "Extra Happy Hour", quan: "Kết Fai", lich: "Chủ nhật · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ Minh", href: "k5.html", venueHref: "k5.html",
+  { thu: [0], luat: "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%", ten: "Extra Happy Hour", quan: "Kết Fai", lich: "Chủ nhật · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ Minh", href: "k5.html", venueHref: "k5.html",
     album: ["img/su-kien/extra-hh-k5/01.webp","img/su-kien/extra-hh-k5/02.webp","img/su-kien/extra-hh-k5/03.webp","img/su-kien/extra-hh-k5/04.webp","img/su-kien/extra-hh-k5/05.webp","img/su-kien/extra-hh-k5/06.webp","img/su-kien/extra-hh-k5/07.webp"], icon: "🎧", mau: "#9A5F8C", rgb: "154,95,140" },
   { thu: "moi", ten: "Giảm 15%", quan: "Tất cả các quán", lich: "Mỗi ngày · Phi công / tiếp viên / bartender (xuất trình ID hoặc trang cá nhân)", href: "#venue-list-home-wrap", icon: "✈️", mau: "#C4883A", rgb: "196,136,58", teaserOnly: true }
 ];
@@ -57,7 +57,7 @@ window.KET_EVENTS = [
     box = document.createElement("div");
     box.className = "alb"; box.hidden = true; box.setAttribute("role","dialog"); box.setAttribute("aria-modal","true");
     box.innerHTML = '<div class="alb-nen"></div><div class="alb-tren"><div class="alb-tit"></div><button type="button" class="alb-dong" aria-label="Đóng">✕</button></div>'+
-      '<div class="alb-ray" tabindex="0"></div><div class="alb-duoi"><div class="alb-lich"></div><div class="alb-so"></div><div class="alb-nut"></div></div>';
+      '<div class="alb-ray" tabindex="0"></div><div class="alb-duoi"><div class="alb-lich"></div><div class="alb-lich alb-luat" hidden></div><div class="alb-so"></div><div class="alb-nut"></div></div>';
     document.body.appendChild(box);
     box.querySelector(".alb-dong").addEventListener("click", dong);
     box.querySelector(".alb-nen").addEventListener("click", dong);
@@ -72,6 +72,7 @@ window.KET_EVENTS = [
     build(); cur = e;
     box.querySelector(".alb-tit").textContent = e.ten + " · " + e.quan;
     box.querySelector(".alb-lich").textContent = e.lich;
+    var lu = box.querySelector(".alb-luat"); lu.textContent = e.luat || ""; lu.hidden = !e.luat;
     var ray = box.querySelector(".alb-ray");
     ray.innerHTML = e.album.map(function(u,i){ return '<figure class="alb-trang"><img src="'+esc(u)+'" alt="'+esc(e.ten+" · "+e.quan+" — ảnh "+(i+1))+'" decoding="async"'+(i>1?' loading="lazy"':'')+'></figure>'; }).join("");
     box.querySelector(".alb-so").textContent = "1 / " + e.album.length;
