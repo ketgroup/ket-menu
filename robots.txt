@@ -3,6 +3,7 @@
 # các trang nội bộ đã có thẻ noindex riêng. Khi dùng tên miền riêng thì file này có hiệu lực.
 User-agent: *
 Allow: /
+Allow: /blog/
 Disallow: /up-anh/
 Disallow: /data/
 Disallow: /experience/
