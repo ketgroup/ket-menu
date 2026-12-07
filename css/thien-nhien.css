@@ -348,3 +348,9 @@ html.alb-mo, html.alb-mo body { overflow: hidden; }
 .alb-nut { display: flex; gap: 8px; margin-left: auto; }
 .alb-btn { padding: 10px 16px; border-radius: 999px; background: #fffdf7; color: var(--olive-dam); font: 700 14px/1 var(--font-ui); text-decoration: none; }
 .alb-btn--po { background: var(--cam); color: #fff; }
+
+/* 5 nút tab site: chữ không bị cắt trên điện thoại hẹp (t2323u) */
+@media (max-width: 400px) {
+  .ios-tab-bar--site { padding-left: 1px; padding-right: 1px; }
+  .ios-tab-bar--site .tab-item { font-size: 9px; padding-left: 0; padding-right: 0; letter-spacing: 0; }
+}

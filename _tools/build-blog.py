@@ -10,7 +10,9 @@ Nguồn bài: _noi-dung/blog/<ngon-ngu>/*.md  (đầu file giữa hai dòng --- 
 Thêm ngôn ngữ: điền LANGS + UI cho ngôn ngữ đó rồi tạo _noi-dung/blog/<lang>/. Hiện chỉ có «vi» (mặc định).
 """
 import argparse, html, json, pathlib, re, shutil, subprocess, sys
+from thanh_tab_site import site_nav
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://ketgroup.github.io/ket-menu/"   # đổi khi có tên miền riêng (đồng bộ với seo-ap-dung.py)
 SITE = "Kết Group"
@@ -39,7 +41,7 @@ UI = {
 def rd(p): return pathlib.Path(p).read_text(encoding="utf8")
 Q = json.loads(subprocess.check_output(["node", str(ROOT / "_tools" / "lay-quan.js")]))
 V, ORDER, HOT = Q["venues"], Q["order"], Q["hotline"]
-CSS_V = "20261207a"
+CSS_V = "20261207d"
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -132,7 +134,10 @@ def head(lang, title, desc, canon_path, og_img, robots, extra=(), og_type="websi
     L += list(extra)
     L += ['<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
           '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap&subset=vietnamese">',
-          '<link rel="stylesheet" href="%scss/blog.css?v=%s">' % ("{UP}", CSS_V)]
+          '<link rel="stylesheet" href="%scss/app.css?v=20261207d">' % "{UP}",
+          '<link rel="stylesheet" href="%scss/thien-nhien.css?v=20261207d">' % "{UP}",
+          '<link rel="stylesheet" href="%scss/blog.css?v=%s">' % ("{UP}", CSS_V),
+          '<script src="%sjs/i18n.js?v=20261207d"></script>' % "{UP}"]
     return "\n".join(L)
 
 def ld(obj): return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -151,11 +156,12 @@ def cta(lang, up):
 def shell(lang, up, head_html, inner, draft=False):
     u = UI[lang]
     banner = '<div class="bl-nhap">%s</div>' % esc(u["draft"]) if draft else ""
-    return ('<!doctype html>\n<html lang="%s">\n<head>\n%s\n</head>\n<body class="bl">%s\n'
+    return ('<!doctype html>\n<html lang="%s">\n<head>\n%s\n</head>\n<body class="bl" data-site-tab="blog">%s\n'
             '<header class="bl-nav"><a class="bl-back" href="%s">← %s</a><a class="bl-blog" href="%sblog/%s/">%s</a></header>\n'
             '<main class="bl-main">\n%s\n</main>\n'
-            '<footer class="bl-foot"><a href="%sprivacy.html">%s</a></footer>\n</body>\n</html>\n') % (
-        lang, head_html.replace("{UP}", up), banner, up, esc(u["home"]), up, lang, esc(u["blog"]), inner, up, esc(u["footer"]))
+            '<footer class="bl-foot"><a href="%sprivacy.html">%s</a></footer>\n'
+            '%s\n<script src="%sjs/app.js?v=20261124a" defer></script>\n</body>\n</html>\n') % (
+        lang, head_html.replace("{UP}", up), banner, up, esc(u["home"]), up, lang, esc(u["blog"]), inner, up, esc(u["footer"]), site_nav(up), up)
 
 def og_jpg(slug, rel):
     """Ảnh OG jpg 1200×630 từ ảnh bài (webp → jpg cho Facebook/Zalo/Google)."""
