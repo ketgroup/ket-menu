@@ -1,7 +1,7 @@
 ---
 tieu_de: Quán cocktail ngon Đà Nẵng: 4 quán Kết và cách chọn quán hợp với tối của bạn
 slug: quan-cocktail-ngon-da-nang
-mo_ta: Gợi ý quán cocktail ngon ở Đà Nẵng: 4 quán Kết Bar, Kết High, Kết Fai, Kết Underground với địa chỉ, giờ mở cửa, ly signature, sự kiện và Happy Hour mỗi ngày.
+mo_ta: Gợi ý quán cocktail ngon ở Đà Nẵng: 4 quán Kết Bar, Kết High, Kết Fai, Kết Underground với địa chỉ, giờ mở cửa, ly signature, sự kiện và Happy Hour mỗi ngày — chương trình Mua 1 round tặng 1 round (cả bàn mỗi người gọi 1 ly).
 tu_khoa: quán cocktail ngon Đà Nẵng
 ngay: 2026-12-07
 trang_thai: xuat-ban
@@ -54,15 +54,19 @@ Kết Underground có câu giới thiệu «Dammm». Menu Vietnamese Taste Seaso
 
 Tối thứ Sáu có Ladies Night 19:30 – 22:30. Thứ Bảy có DJ và Extra Happy Hour. 
 
-## Happy Hour và Round 2 miễn phí
+## Happy Hour và Mua 1 round tặng 1 round
 
-Cả 4 quán có Happy Hour mỗi ngày từ 19:30 đến 20:30 với chương trình **Round 2 miễn phí**. Luật rất rõ:
+Cả 4 quán có Happy Hour mỗi ngày từ 19:30 đến 20:30 với chương trình **Mua 1 round tặng 1 round**.
+
+Cả bàn mỗi người gọi 1 ly.
+
+Luật rất rõ:
 
 - Áp dụng khi mọi người trong bàn đều gọi 1 ly trả tiền ở round đầu.
-- Sau khi cả bàn uống xong round đầu, quán phục vụ round 2 miễn phí, số ly bằng số ly đã mua.
+- Sau khi cả bàn uống xong round đầu, quán phục vụ round tặng, số ly bằng số ly đã mua.
 - Nhân viên sẽ báo luật khi mở order.
 
-Extra Happy Hour kéo dài Round 2 miễn phí tới 21:30: thứ Tư ở Kết High, Chủ nhật ở Kết Fai và thứ Bảy ở Kết Underground. Phi công, tiếp viên và bartender được giảm 15% mỗi ngày tại cả 4 quán, chỉ cần xuất trình ID hoặc trang cá nhân.
+Extra Happy Hour kéo dài chương trình Mua 1 round tặng 1 round tới 21:30: thứ Tư ở Kết High, Chủ nhật ở Kết Fai và thứ Bảy ở Kết Underground. Cả bàn mỗi người gọi 1 ly. Phi công, tiếp viên và bartender được giảm 15% mỗi ngày tại cả 4 quán, chỉ cần xuất trình ID hoặc trang cá nhân.
 
 ## Chọn quán nào cho tối nay?
 
@@ -83,9 +87,9 @@ Kết Bar, Kết High và Kết Underground đón khách từ 19:00 và phục v
 
 Ly signature thường từ khoảng 160.000đ đến 230.000đ tuỳ quán. Giá chưa gồm 5% phí dịch vụ. Xem giá từng món trên trang menu mỗi quán.
 
-### Round 2 miễn phí áp dụng thế nào?
+### Mua 1 round tặng 1 round áp dụng thế nào?
 
-Áp dụng khi mọi người trong bàn đều gọi 1 ly trả tiền ở round đầu. Sau khi uống xong round đầu, quán phục vụ round 2 miễn phí với số ly bằng số ly đã mua.
+Cả bàn mỗi người gọi 1 ly. Áp dụng khi mọi người trong bàn đều gọi 1 ly trả tiền ở round đầu. Sau khi uống xong round đầu, quán phục vụ round tặng với số ly bằng số ly đã mua.
 
 ### Làm sao để đặt bàn?
 

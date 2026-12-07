@@ -66,9 +66,13 @@ Bạn có thể gọi một ly signature cùng pizza hoặc pasta. Ví dụ Pizz
 
 Cứ nói với nhân viên bạn thích vị gì để được gợi ý ly phù hợp.
 
-## Uống ly đầu tiên với Round 2 miễn phí
+## Uống ly đầu tiên với Mua 1 round tặng 1 round
 
-Happy Hour tại cả 4 quán diễn ra mỗi ngày từ 19:30 đến 20:30, với chương trình **Round 2 miễn phí**. Chương trình áp dụng khi mọi người trong bàn đều gọi 1 ly trả tiền ở round đầu. Sau khi uống xong round đầu, quán phục vụ round 2 miễn phí với số ly bằng số ly đã mua. Nhân viên sẽ báo luật khi mở order, nên bạn cứ hỏi nếu chưa rõ. Đây là lúc thử ly signature mà không ngại giá.
+Happy Hour tại cả 4 quán diễn ra mỗi ngày từ 19:30 đến 20:30, với chương trình **Mua 1 round tặng 1 round**.
+
+Cả bàn mỗi người gọi 1 ly.
+
+Chương trình áp dụng khi mọi người trong bàn đều gọi 1 ly trả tiền ở round đầu. Sau khi uống xong round đầu, quán phục vụ round tặng với số ly bằng số ly đã mua. Nhân viên sẽ báo luật khi mở order, nên bạn cứ hỏi nếu chưa rõ. Đây là lúc thử ly signature mà không ngại giá.
 
 ## Câu hỏi thường gặp
 
