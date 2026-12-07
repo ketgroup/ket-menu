@@ -186,7 +186,9 @@
     "cả bàn mỗi người gọi 1 ly": "ทั้งโต๊ะต้องสั่งคนละ 1 แก้ว",
     "Hết giờ không tặng thêm": "หมดเวลาแล้วไม่แถมเพิ่ม",
     "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "หนึ่งบิลเลือกได้อย่างเดียว: ซื้อ 1 รอบ แถม 1 รอบ หรือส่วนลด 15%",
-    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "เครื่องดื่มที่แถมเป็นค็อกเทลที่ลูกค้าเลือกเอง ราคาไม่สูงกว่าแก้วที่ซื้อ"
+    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "เครื่องดื่มที่แถมเป็นค็อกเทลที่ลูกค้าเลือกเอง ราคาไม่สูงกว่าแก้วที่ซื้อ",
+    "Xem trên Google Maps": "ดูบน Google Maps",
+    "Viết đánh giá": "เขียนรีวิว"
   },
   "p": {
     "gift": "เลือกของฟรีแล้ว {a}/{b}",

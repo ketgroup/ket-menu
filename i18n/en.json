@@ -193,7 +193,9 @@
     "cả bàn mỗi người gọi 1 ly": "everyone at the table orders 1 drink",
     "Hết giờ không tặng thêm": "No extra free round after the hours end",
     "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "One offer per bill: Buy 1 round get 1 round or 15% off",
-    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "The free drink is a cocktail of your choice, priced no higher than the one you bought"
+    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "The free drink is a cocktail of your choice, priced no higher than the one you bought",
+    "Xem trên Google Maps": "View on Google Maps",
+    "Viết đánh giá": "Write a review"
   },
   "p": {
     "gift": "{a}/{b} free items chosen",

@@ -186,7 +186,9 @@
     "cả bàn mỗi người gọi 1 ly": "테이블 전원 각 1잔 주문",
     "Hết giờ không tặng thêm": "시간이 끝나면 추가 증정 없음",
     "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "계산서당 하나만 선택: 1라운드 구매 시 1라운드 증정 또는 15% 할인",
-    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "증정 음료는 칵테일만, 직접 선택, 구매한 잔보다 비싸지 않아야 합니다"
+    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "증정 음료는 칵테일만, 직접 선택, 구매한 잔보다 비싸지 않아야 합니다",
+    "Xem trên Google Maps": "Google 지도에서 보기",
+    "Viết đánh giá": "리뷰 쓰기"
   },
   "p": {
     "gift": "무료 메뉴 {a}/{b} 선택",

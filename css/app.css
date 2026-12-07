@@ -523,7 +523,9 @@ body[data-venue-light-accent="true"] .venue-info-link {
   padding: 12px 16px 14px;
 }
 
-.ios-btn--tripadvisor {
+.ios-btn--tripadvisor,
+.ios-btn--maps,
+.ios-btn--review {
   width: 100%;
   min-height: 44px;
   margin-top: 8px;

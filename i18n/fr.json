@@ -186,7 +186,9 @@
     "cả bàn mỗi người gọi 1 ly": "toute la table commande 1 verre chacun",
     "Hết giờ không tặng thêm": "Passé l'horaire, plus de verre offert",
     "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Une seule offre par addition : 1 round acheté = 1 round offert ou 15 % de réduction",
-    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "Le verre offert est un cocktail au choix, au prix égal ou inférieur à celui acheté"
+    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "Le verre offert est un cocktail au choix, au prix égal ou inférieur à celui acheté",
+    "Xem trên Google Maps": "Voir sur Google Maps",
+    "Viết đánh giá": "Écrire un avis"
   },
   "p": {
     "gift": "{a}/{b} articles offerts choisis",

@@ -43,7 +43,12 @@ def kiem_gio():
 def dia_chi(k):
     a = V[k]["address"]
     a = re.sub(r",\s*Đà Nẵng$", "", a)
-    return {"@type": "PostalAddress", "streetAddress": a, "addressLocality": "Đà Nẵng", "addressCountry": "VN"}
+    d = {"@type": "PostalAddress", "streetAddress": a, "addressLocality": "Đà Nẵng", "addressCountry": "VN"}
+    if V[k].get("addressRegion"):
+        d["addressRegion"] = V[k]["addressRegion"]
+    if V[k].get("postalCode"):
+        d["postalCode"] = V[k]["postalCode"]
+    return d
 
 def quan_ld(k, day_du=True):
     v = V[k]
@@ -66,8 +71,14 @@ def quan_ld(k, day_du=True):
     }
     same = list(MXH[k])
     if v.get("tripadvisor"): same.append(v["tripadvisor"])
+    if v.get("maps"): same.append(v["maps"])
     d["sameAs"] = same
     if v.get("maps"): d["hasMap"] = v["maps"]
+    geo = v.get("geo") or {}
+    if geo.get("lat") is not None and geo.get("lng") is not None:
+        d["geo"] = {"@type": "GeoCoordinates", "latitude": geo["lat"], "longitude": geo["lng"]}
+    d["servesCuisine"] = "Cocktails"
+    # Không thêm aggregateRating (không tự khai điểm).
     return d
 
 ORG = {
@@ -94,7 +105,7 @@ P["k2.html"] = dict(
     desc="Menu Kết High (K2), tầng 3, 200 Bạch Đằng, Đà Nẵng: cocktail signature theo vùng miền Việt Nam, đón khách từ 19:00, phục vụ đồ uống 19:30–02:30.",
     path="k2.html", og=ANH_QUAN["k2"], venue="k2")
 P["k5.html"] = dict(
-    title="Menu Kết Fai (K5) – Kitchen & Bar Đà Nẵng, 138 Đỗ Bá",
+    title="Menu Kết Fai (K5) – Cocktail bar & Café Đà Nẵng, 138 Đỗ Bá",
     desc="Menu Kết Fai (K5) tại 138 Đỗ Bá, Đà Nẵng: bếp và cà phê 16:00–22:30, cocktail 19:00–02:30, đêm nhảy Bachata, Salsa, Kizomba.",
     path="k5.html", og=ANH_QUAN["k5"], venue="k5")
 P["k9.html"] = dict(
