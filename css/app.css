@@ -1715,10 +1715,9 @@ body {
 }
 
 .about-closing {
-  padding: 64px 24px 72px;
+  padding: 24px 24px 72px;
   text-align: center;
   background: #000;
-  border-top: 1px solid var(--separator);
 }
 
 .about-closing h2 {
@@ -1795,6 +1794,10 @@ body[data-apply] .apply-submit:active { transform: scale(.95) !important; }
 /* Trang chủ: tiêu đề nhóm kiểu iOS large section header */
 .page-home .inset-group { padding-top: 28px; }
 .page-home .home-hero + .inset-group { padding-top: 12px; }
+.page-home main .inset-group { padding: 0; margin-top: 28px; }
+.page-home main .inset-group + .home-section-title { margin-top: 28px; }
+.home-venues { padding: 0; margin: 0; }
+.home-venues .about-venue-grid { margin: 0; }
 .home-section-title { margin: 0 0 10px 4px; font-family: var(--font-ui); font-size: 22px; font-weight: 700; letter-spacing: -0.4px; color: var(--label-primary); line-height: 1.2; }
 .home-section-title ~ .home-section-title { margin-top: 28px; }
 .home-section-title:has(+ .home-section-sub) { margin-bottom: 2px; }
