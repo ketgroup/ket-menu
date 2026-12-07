@@ -186,7 +186,7 @@
     "cả bàn mỗi người gọi 1 ly": "테이블 전원 각 1잔 주문",
     "Hết giờ không tặng thêm": "시간이 끝나면 추가 증정 없음",
     "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "계산서당 하나만 선택: 1라운드 구매 시 1라운드 증정 또는 15% 할인",
-    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "증정 음료는 칵테일만, 직접 선택, 구매한 잔보다 비싸지 않아야 합니다"
+    "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình": "증정은 칵테일만, 직접 선택. 더 비싸면 차액을 내시면 됩니다. 각자 본인이 산 잔과 비교"
   },
   "p": {
     "gift": "무료 메뉴 {a}/{b} 선택",
