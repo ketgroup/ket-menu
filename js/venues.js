@@ -25,6 +25,7 @@ window.KET_VENUES = {
     promos: [
       "Happy Hour · Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly",
       "Thứ 3 · You are bartender · Vào quầy tự pha, giảm 50% ly đó",
+      "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
     address: "04 Phan Kế Bính, Thuận Phước, Hải Châu, Đà Nẵng",
@@ -49,6 +50,7 @@ window.KET_VENUES = {
     promos: [
       "Happy Hour · Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly",
       "Thứ 4 · Extra Happy Hour · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ Minh",
+      "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
     address: "Tầng 3, 200 Bạch Đằng, Hải Châu, Đà Nẵng",
@@ -75,6 +77,7 @@ window.KET_VENUES = {
       "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang",
       "Thứ 6 · Social Dance Night · Vào cửa miễn phí",
       "Chủ nhật · Extra Happy Hour · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ Minh",
+      "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
     address: "138 Đỗ Bá, An Thượng, Đà Nẵng",
@@ -98,8 +101,9 @@ window.KET_VENUES = {
     priceNote: "Giá chưa gồm 5% phí dịch vụ",
     promos: [
       "Happy Hour · Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly",
-      "Thứ 6 · Ladies night · Mua 1 tặng 1 cocktail · DJ Minh",
+      "Thứ 6 · Ladies night · 19:30–22:30 · Mua 1 tặng 1 cocktail · DJ Minh",
       "Thứ 7 · Extra Happy Hour · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ Minh",
+      "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
     address: "106 Bạch Đằng – 04 Hùng Vương, Hải Châu",

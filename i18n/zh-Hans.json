@@ -183,7 +183,10 @@
     "Kim Cương": "钻石",
     "Mua 1 round tặng 1 round": "买一轮送一轮",
     "Mua 1 round tặng 1 round tới 21:30": "买一轮送一轮，至 21:30",
-    "cả bàn mỗi người gọi 1 ly": "全桌每人需点 1 杯"
+    "cả bàn mỗi người gọi 1 ly": "全桌每人需点 1 杯",
+    "Hết giờ không tặng thêm": "时段结束后不再赠送",
+    "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "每单只能选一种：买一轮送一轮或减免15%",
+    "Ly tặng chỉ là cocktail, khách tự chọn, giá không cao hơn ly đã mua": "赠送的只能是鸡尾酒，由客人自选，价格不高于已购那一杯"
   },
   "p": {
     "gift": "已选 {a}/{b} 份免费品",
