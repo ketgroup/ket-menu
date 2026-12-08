@@ -234,7 +234,7 @@ def shell(lang, up, head_html, inner, draft=False):
             '<header class="bl-nav"><a class="bl-back" href="%s">← %s</a><a class="bl-blog" href="%sblog/%s/">%s</a></header>\n'
             '<main class="bl-main">\n%s\n</main>\n'
             '<footer class="bl-foot"><a href="%sprivacy.html">%s</a></footer>\n'
-            '%s\n<script src="%sjs/app.js?v=20261124a" defer></script>\n</body>\n</html>\n') % (
+            '%s\n<script src="%sjs/app.js?v=20261124a" defer></script>\n<script src="/ket-menu/js/dem-luot.js?v=20261207k" defer></script>\n</body>\n</html>\n') % (
         LANGS[lang]["hreflang"], head_html.replace("{UP}", up), banner, up, esc(u["home"]), up, lang, esc(u["blog"]), inner, up, esc(u["footer"]), site_nav(up), up)
 
 def maps_url(k):
