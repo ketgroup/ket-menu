@@ -339,6 +339,21 @@ def main():
             if fq:
                 extra.append(ld({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": LANGS[lg]["hreflang"],
                                  "mainEntity": [{"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q_, a_ in fq]}))
+            # Recipe (bài công thức): cong_thuc_ten, cong_thuc_nguyen_lieu (a | b), cong_thuc_buoc (b1 | b2), cong_thuc_loai, cong_thuc_thoi_gian (ISO 8601), cong_thuc_khau_phan
+            if fm.get("cong_thuc_nguyen_lieu") and fm.get("cong_thuc_buoc"):
+                tach = lambda v: [x.strip() for x in v.split("|") if x.strip()]
+                rc = {"@context": "https://schema.org", "@type": "Recipe", "name": fm.get("cong_thuc_ten", fm["tieu_de"]), "description": fm["mo_ta"],
+                      "image": [og], "datePublished": fm["ngay"], "inLanguage": LANGS[lg]["hreflang"], "author": {"@type": "Organization", "name": SITE, "url": BASE},
+                      "keywords": fm.get("tu_khoa", ""), "recipeCategory": fm.get("cong_thuc_loai", "Drink"), "recipeYield": fm.get("cong_thuc_khau_phan", "1"),
+                      "recipeIngredient": tach(fm["cong_thuc_nguyen_lieu"]),
+                      "recipeInstructions": [{"@type": "HowToStep", "position": i + 1, "text": t_} for i, t_ in enumerate(tach(fm["cong_thuc_buoc"]))]}
+                if fm.get("cong_thuc_thoi_gian"): rc["totalTime"] = fm["cong_thuc_thoi_gian"]
+                extra.append(ld(rc))
+            # ItemList (bài top/danh sách): danh_sach: Mục 1 | Mục 2 | ...
+            if fm.get("danh_sach"):
+                its = [x.strip() for x in fm["danh_sach"].split("|") if x.strip()]
+                extra.append(ld({"@context": "https://schema.org", "@type": "ItemList", "name": fm["tieu_de"], "inLanguage": LANGS[lg]["hreflang"], "numberOfItems": len(its),
+                                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n_} for i, n_ in enumerate(its)]}))
             hd = head(lg, fm["tieu_de"], fm["mo_ta"], canon, og, "noindex,nofollow" if draft else None, extra, "article")
             meta = '<p class="bl-ngay">%s %s</p>' % (esc(u["published"]), esc(fm["ngay"].split("-")[2] + "/" + fm["ngay"].split("-")[1] + "/" + fm["ngay"].split("-")[0]))
             # đặt dòng ngày ngay sau H1
