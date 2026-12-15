@@ -175,7 +175,7 @@
     "KET FAI · Thứ 4 Latin dance · Thứ 6 Social Dance Night · Vào cửa miễn phí": "KET FAI · Mittwoch Latin dance · Freitag Social Dance Night · Freier Eintritt",
     "Giá chưa gồm 5% phí dịch vụ": "Preise exklusive 5 % Servicegebühr",
     "Giá": "Preis",
-    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "Mittwoch · Latin dance · Freier Eintritt · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger",
+    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "Mittwoch · Latin dance · Freier Eintritt · 1 Cocktail kaufen, 1 Glas Wein gratis",
     "Thành viên Kết": "Kết-Mitglieder",
     "thành viên": "Mitglieder",
     "Bạc": "Silber",
@@ -192,7 +192,8 @@
     "Thứ 3 đến chủ nhật (trừ thứ 2)": "Dienstag bis Sonntag (außer Montag)",
     "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "Erste Bestellung mit Getränken und Essen: 2 Eier, 1 Brot und 2 Maiskolben gratis",
     "Giảm 5% toàn bộ menu": "5% Rabatt auf die gesamte Karte",
-    "Không có Happy hour": "Kein Happy hour"
+    "Không có Happy hour": "Kein Happy hour",
+    "Mua 1 cocktail tặng 1 ly vang": "1 Cocktail kaufen, 1 Glas Wein gratis"
   },
   "p": {
     "gift": "{a}/{b} Gratisartikel gewählt",

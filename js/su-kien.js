@@ -6,7 +6,7 @@
 window.KET_EVENTS = [
   { thu: [2], ten: "You’re Bartender", quan: "Kết Bar", lich: "Thứ 3 hằng tuần · 20:30 – 22:30 · Giảm 50% cho khách tham gia vào quầy pha chế", href: "k1.html", venueHref: "k1.html",
     album: ["img/su-kien/you-re-bartender-k1/01.webp","img/su-kien/you-re-bartender-k1/02.webp","img/su-kien/you-re-bartender-k1/03.webp","img/su-kien/you-re-bartender-k1/04.webp"], icon: "🍸", mau: "#C4622D", rgb: "196,98,45" },
-  { thu: [3], ten: "Wednesday Social", quan: "Kết Fai", lich: "Thứ 4 · Bachata, Salsa & Kizomba · Every cocktail = 1 free drink", href: "pre-order-k5.html", venueHref: "k5.html", preorder: true, freeEntry: true,
+  { thu: [3], ten: "Wednesday Social", quan: "Kết Fai", lich: "Thứ 4 · Bachata, Salsa & Kizomba · Mua 1 cocktail tặng 1 ly vang", href: "pre-order-k5.html", venueHref: "k5.html", preorder: true, freeEntry: true,
     album: ["img/su-kien/wednesday-social-k5/01.webp","img/su-kien/wednesday-social-k5/03.webp"], icon: "💃", mau: "#9A5F8C", rgb: "154,95,140" },
   { thu: [3], luat: "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%", ten: "Extra Happy Hour", quan: "Kết High", lich: "Thứ 4 · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ anh Minh", href: "k2.html", venueHref: "k2.html",
     album: ["img/su-kien/dj-minh-k2/01.webp","img/su-kien/dj-minh-k2/02.webp","img/su-kien/dj-minh-k2/03.webp","img/su-kien/dj-minh-k2/04.webp","img/su-kien/dj-minh-k2/05.webp","img/su-kien/dj-minh-k2/06.webp"], icon: "🎧", mau: "#6E8B4B", rgb: "110,139,75" },

@@ -175,7 +175,7 @@
     "KET FAI · Thứ 4 Latin dance · Thứ 6 Social Dance Night · Vào cửa miễn phí": "KET FAI · 수요일 Latin dance · 금요일 Social Dance Night · 무료 입장",
     "Giá chưa gồm 5% phí dịch vụ": "가격에 서비스 요금 5% 미포함",
     "Giá": "가격",
-    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "수요일 · Latin dance · 무료 입장 · Buy 1 cocktail/mocktail get 1 wine / coconut / 3 waters / 1 Tiger",
+    "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang": "수요일 · Latin dance · 무료 입장 · 칵테일 1잔 주문 시 와인 1잔 무료",
     "Thành viên Kết": "Kết 회원",
     "thành viên": "명의 회원",
     "Bạc": "실버",
@@ -192,7 +192,8 @@
     "Thứ 3 đến chủ nhật (trừ thứ 2)": "화요일~일요일 (월요일 제외)",
     "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "음료와 음식을 함께 주문한 첫 주문 시 달걀 2개, 빵 1개, 옥수수 2개 증정",
     "Giảm 5% toàn bộ menu": "전체 메뉴 5% 할인",
-    "Không có Happy hour": "Happy hour 없음"
+    "Không có Happy hour": "Happy hour 없음",
+    "Mua 1 cocktail tặng 1 ly vang": "칵테일 1잔 주문 시 와인 1잔 무료"
   },
   "p": {
     "gift": "무료 메뉴 {a}/{b} 선택",
