@@ -193,7 +193,9 @@
     "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "Primer pedido con bebidas y comida: 2 huevos, 1 pan y 2 mazorcas gratis",
     "Giảm 5% toàn bộ menu": "5% de descuento en toda la carta",
     "Không có Happy hour": "Sin Happy hour",
-    "Mua 1 cocktail tặng 1 ly vang": "Compra 1 cóctel y te regalamos 1 copa de vino"
+    "Mua 1 cocktail tặng 1 ly vang": "Compra 1 cóctel y te regalamos 1 copa de vino",
+    "Không cộng dồn ưu đãi khác": "No acumulable con otras ofertas",
+    "Phí dịch vụ 5% vẫn giữ nguyên": "Se mantiene el 5 % de cargo por servicio"
   },
   "p": {
     "gift": "{a}/{b} artículos gratis elegidos",

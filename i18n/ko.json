@@ -193,7 +193,9 @@
     "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "음료와 음식을 함께 주문한 첫 주문 시 달걀 2개, 빵 1개, 옥수수 2개 증정",
     "Giảm 5% toàn bộ menu": "전체 메뉴 5% 할인",
     "Không có Happy hour": "Happy hour 없음",
-    "Mua 1 cocktail tặng 1 ly vang": "칵테일 1잔 주문 시 와인 1잔 무료"
+    "Mua 1 cocktail tặng 1 ly vang": "칵테일 1잔 주문 시 와인 1잔 무료",
+    "Không cộng dồn ưu đãi khác": "다른 할인과 중복 적용 불가",
+    "Phí dịch vụ 5% vẫn giữ nguyên": "5% 봉사료는 그대로 적용"
   },
   "p": {
     "gift": "무료 메뉴 {a}/{b} 선택",

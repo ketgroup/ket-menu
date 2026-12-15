@@ -193,7 +193,9 @@
     "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "Primo ordine con bevande e cibo: 2 uova, 1 pane e 2 pannocchie in omaggio",
     "Giảm 5% toàn bộ menu": "5% di sconto su tutto il menu",
     "Không có Happy hour": "Nessun Happy hour",
-    "Mua 1 cocktail tặng 1 ly vang": "Acquista 1 cocktail e ricevi 1 bicchiere di vino in omaggio"
+    "Mua 1 cocktail tặng 1 ly vang": "Acquista 1 cocktail e ricevi 1 bicchiere di vino in omaggio",
+    "Không cộng dồn ưu đãi khác": "Non cumulabile con altre offerte",
+    "Phí dịch vụ 5% vẫn giữ nguyên": "Il costo di servizio del 5% resta applicato"
   },
   "p": {
     "gift": "{a}/{b} articoli gratis scelti",

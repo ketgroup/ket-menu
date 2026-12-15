@@ -193,7 +193,9 @@
     "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "首次點單含飲品和食物即贈2個雞蛋、1份麵包、2份玉米",
     "Giảm 5% toàn bộ menu": "全單5%折扣",
     "Không có Happy hour": "無Happy hour",
-    "Mua 1 cocktail tặng 1 ly vang": "購買1杯雞尾酒贈1杯葡萄酒"
+    "Mua 1 cocktail tặng 1 ly vang": "購買1杯雞尾酒贈1杯葡萄酒",
+    "Không cộng dồn ưu đãi khác": "不可與其他優惠同時使用",
+    "Phí dịch vụ 5% vẫn giữ nguyên": "仍收取5%服務費"
   },
   "p": {
     "gift": "已選 {a}/{b} 份免費品",

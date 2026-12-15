@@ -193,7 +193,9 @@
     "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "Erste Bestellung mit Getränken und Essen: 2 Eier, 1 Brot und 2 Maiskolben gratis",
     "Giảm 5% toàn bộ menu": "5% Rabatt auf die gesamte Karte",
     "Không có Happy hour": "Kein Happy hour",
-    "Mua 1 cocktail tặng 1 ly vang": "1 Cocktail kaufen, 1 Glas Wein gratis"
+    "Mua 1 cocktail tặng 1 ly vang": "1 Cocktail kaufen, 1 Glas Wein gratis",
+    "Không cộng dồn ưu đãi khác": "Nicht mit anderen Angeboten kombinierbar",
+    "Phí dịch vụ 5% vẫn giữ nguyên": "5 % Servicegebühr fällt weiterhin an"
   },
   "p": {
     "gift": "{a}/{b} Gratisartikel gewählt",

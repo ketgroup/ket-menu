@@ -193,7 +193,9 @@
     "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "ドリンクとフードを含む最初の注文で卵2個・パン1個・コーン2本をサービス",
     "Giảm 5% toàn bộ menu": "メニュー全品5%オフ",
     "Không có Happy hour": "Happy hourなし",
-    "Mua 1 cocktail tặng 1 ly vang": "カクテル1杯ご注文でワイン1杯無料"
+    "Mua 1 cocktail tặng 1 ly vang": "カクテル1杯ご注文でワイン1杯無料",
+    "Không cộng dồn ưu đãi khác": "他の割引との併用不可",
+    "Phí dịch vụ 5% vẫn giữ nguyên": "5%のサービス料は別途かかります"
   },
   "p": {
     "gift": "無料アイテム {a}/{b} 選択済み",
