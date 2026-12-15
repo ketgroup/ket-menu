@@ -21,7 +21,7 @@ window.KET_EVENTS = [
   { thu: [0], ten: "Sunday Night Vibes", quan: "Kết Fai", lich: "Chủ nhật · Afro • R&B • Soul · DJ MINZ · 21:30 – 23:30 · Ket Fai Music Night", href: "k5.html", venueHref: "k5.html",
     album: ["img/su-kien/extra-hh-k5/01.webp","img/su-kien/extra-hh-k5/02.webp","img/su-kien/extra-hh-k5/03.webp","img/su-kien/extra-hh-k5/04.webp","img/su-kien/extra-hh-k5/05.webp","img/su-kien/extra-hh-k5/06.webp","img/su-kien/extra-hh-k5/07.webp"], icon: "🎧", mau: "#9A5F8C", rgb: "154,95,140" },
   { thu: "moi", ten: "Happy hour K5", quan: "Kết Fai", lich: "Thứ 3 đến chủ nhật · 18:30 – 20:30 · Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp", href: "k5.html", venueHref: "k5.html", icon: "🍸", mau: "#9A5F8C", rgb: "154,95,140" },
-  { thu: [1], ten: "Golden Monday", quan: "Kết Fai", lich: "Thứ 2 · 19:00 – 23:59 · Giảm 5% toàn bộ menu · Không có Happy hour", href: "k5.html", venueHref: "k5.html", icon: "✨", mau: "#9A5F8C", rgb: "154,95,140" },
+  { thu: [1], ten: "KET FAI'S SPECIAL MONDAY", quan: "Kết Fai", lich: "Thứ 2 · 19:00 – 23:59 · Giảm 5% toàn bộ menu · Không có Happy hour", href: "k5.html", venueHref: "k5.html", icon: "✨", mau: "#9A5F8C", rgb: "154,95,140" },
   { thu: "moi", ten: "Giảm 15%", quan: "Tất cả các quán", lich: "Mỗi ngày · Phi công / tiếp viên / bartender (xuất trình ID hoặc trang cá nhân)", href: "#venue-list-home-wrap", icon: "✈️", mau: "#C4883A", rgb: "196,136,58", teaserOnly: true }
 ];
 (function(){

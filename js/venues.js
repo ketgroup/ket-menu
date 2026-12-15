@@ -74,7 +74,7 @@ window.KET_VENUES = {
     priceNote: "Giá chưa gồm 5% phí dịch vụ",
     promos: [
       "Happy hour K5 · 18:30–20:30 · Thứ 3 đến chủ nhật (trừ thứ 2) · Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp",
-      "Thứ 2 · Golden Monday · 19:00–23:59 · Giảm 5% toàn bộ menu · Không có Happy hour",
+      "Thứ 2 · KET FAI'S SPECIAL MONDAY · 19:00–23:59 · Giảm 5% toàn bộ menu · Không có Happy hour",
       "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang",
       "Thứ 6 · Social Dance Night · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang",
       "Chủ nhật · Sunday Night Vibes · DJ MINZ · 21:30–23:30 · Afro • R&B • Soul",
