@@ -73,11 +73,11 @@ window.KET_VENUES = {
     hoursEn: ["Kitchen & Coffee 4:00 – 10:30 PM (last order 10:30 PM)", "Cocktails 7:00 PM – 2:30 AM"],
     priceNote: "Giá chưa gồm 5% phí dịch vụ",
     promos: [
-      "Happy Hour · Mỗi ngày 19:30–20:30 · Mua 1 round tặng 1 round · cả bàn mỗi người gọi 1 ly",
+      "Happy hour K5 · 18:30–20:30 · Thứ 3 đến chủ nhật (trừ thứ 2) · Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp",
+      "Thứ 2 · Golden Monday · 19:00–23:59 · Giảm 5% toàn bộ menu · Không có Happy hour",
       "Thứ 4 · Latin dance · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang",
-      "Thứ 6 · Social Dance Night · Vào cửa miễn phí",
-      "Chủ nhật · Extra Happy Hour · Mua 1 round tặng 1 round tới 21:30 · cả bàn mỗi người gọi 1 ly · DJ Minh",
-      "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%",
+      "Thứ 6 · Social Dance Night · Vào cửa miễn phí · Mua 1 cocktail tặng 1 ly vang",
+      "Chủ nhật · Sunday Night Vibes · DJ MINZ · 21:30–23:30 · Afro • R&B • Soul",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
     address: "138 Đỗ Bá, An Thượng, Đà Nẵng",

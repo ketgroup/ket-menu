@@ -186,7 +186,13 @@
     "cả bàn mỗi người gọi 1 ly": "toda la mesa pide 1 copa por persona",
     "Hết giờ không tặng thêm": "Terminado el horario no se regalan más rondas",
     "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Una sola oferta por cuenta: Compra 1 ronda, llévate 1 ronda o 15 % de descuento",
-    "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình": "El cóctel de cortesía lo elige el cliente; si es más caro, paga la diferencia; cada uno se compara con su propia copa"
+    "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình": "El cóctel de cortesía lo elige el cliente; si es más caro, paga la diferencia; cada uno se compara con su propia copa",
+    "Thứ 2": "Lunes",
+    "Thứ 3 đến chủ nhật": "De martes a domingo",
+    "Thứ 3 đến chủ nhật (trừ thứ 2)": "De martes a domingo (excepto lunes)",
+    "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "Primer pedido con bebidas y comida: 2 huevos, 1 pan y 2 mazorcas gratis",
+    "Giảm 5% toàn bộ menu": "5% de descuento en toda la carta",
+    "Không có Happy hour": "Sin Happy hour"
   },
   "p": {
     "gift": "{a}/{b} artículos gratis elegidos",

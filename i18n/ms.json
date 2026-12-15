@@ -186,7 +186,13 @@
     "cả bàn mỗi người gọi 1 ly": "setiap orang di meja perlu pesan 1 minuman",
     "Hết giờ không tặng thêm": "Selepas waktu tamat tiada tambahan percuma",
     "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "Satu tawaran setiap bil: Beli 1 pusingan, percuma 1 pusingan atau diskaun 15%",
-    "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình": "Koktel pilihan tetamu; bayar beza jika lebih mahal; setiap orang dibanding dengan minumannya sendiri"
+    "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình": "Koktel pilihan tetamu; bayar beza jika lebih mahal; setiap orang dibanding dengan minumannya sendiri",
+    "Thứ 2": "Monday",
+    "Thứ 3 đến chủ nhật": "Tuesday to Sunday",
+    "Thứ 3 đến chủ nhật (trừ thứ 2)": "Tuesday to Sunday (except Monday)",
+    "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "First order with both drinks and food gets 2 eggs, 1 bread and 2 corn ribs",
+    "Giảm 5% toàn bộ menu": "5% off the entire menu",
+    "Không có Happy hour": "No Happy hour"
   },
   "p": {
     "gift": "{a}/{b} item percuma dipilih",

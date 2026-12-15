@@ -186,7 +186,13 @@
     "cả bàn mỗi người gọi 1 ly": "テーブル全員が1杯ずつ注文",
     "Hết giờ không tặng thêm": "時間終了後の追加サービスはありません",
     "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "1会計につきどちらか1つ：1ラウンド買うと1ラウンドサービスまたは15%割引",
-    "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình": "サービスの1杯はカクテルのみ、お客様が選択。高い場合は差額を支払い。各自購入した杯と比較"
+    "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình": "サービスの1杯はカクテルのみ、お客様が選択。高い場合は差額を支払い。各自購入した杯と比較",
+    "Thứ 2": "月曜日",
+    "Thứ 3 đến chủ nhật": "火曜日〜日曜日",
+    "Thứ 3 đến chủ nhật (trừ thứ 2)": "火曜日〜日曜日（月曜日を除く）",
+    "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "ドリンクとフードを含む最初の注文で卵2個・パン1個・コーン2本をサービス",
+    "Giảm 5% toàn bộ menu": "メニュー全品5%オフ",
+    "Không có Happy hour": "Happy hourなし"
   },
   "p": {
     "gift": "無料アイテム {a}/{b} 選択済み",

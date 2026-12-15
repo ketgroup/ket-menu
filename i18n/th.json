@@ -186,7 +186,13 @@
     "cả bàn mỗi người gọi 1 ly": "ทั้งโต๊ะต้องสั่งคนละ 1 แก้ว",
     "Hết giờ không tặng thêm": "หมดเวลาแล้วไม่แถมเพิ่ม",
     "Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%": "หนึ่งบิลเลือกได้อย่างเดียว: ซื้อ 1 รอบ แถม 1 รอบ หรือส่วนลด 15%",
-    "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình": "ค็อกเทลที่ลูกค้าเลือกเอง ถ้าแพงกว่าให้จ่ายส่วนต่าง แต่ละคนเทียบกับแก้วของตนเอง"
+    "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình": "ค็อกเทลที่ลูกค้าเลือกเอง ถ้าแพงกว่าให้จ่ายส่วนต่าง แต่ละคนเทียบกับแก้วของตนเอง",
+    "Thứ 2": "Monday",
+    "Thứ 3 đến chủ nhật": "Tuesday to Sunday",
+    "Thứ 3 đến chủ nhật (trừ thứ 2)": "Tuesday to Sunday (except Monday)",
+    "Lượt order đầu có cả đồ uống và đồ ăn được tặng 2 trứng, 1 bánh, 2 bắp": "First order with both drinks and food gets 2 eggs, 1 bread and 2 corn ribs",
+    "Giảm 5% toàn bộ menu": "5% off the entire menu",
+    "Không có Happy hour": "No Happy hour"
   },
   "p": {
     "gift": "เลือกของฟรีแล้ว {a}/{b}",
