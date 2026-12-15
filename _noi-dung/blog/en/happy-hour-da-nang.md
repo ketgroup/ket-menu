@@ -48,7 +48,7 @@ Four friends sit down at Kết Bar at 7:45 PM and each orders a drink. The menu 
 On three nights a bar stretches the same offer until 9:30 PM:
 
 - **Wednesday:** Kết High, 3rd floor, 200 Bach Dang.
-- **Saturday:** Kết Underground, 106 Bach Dang – 04 Hung Vuong.
+- **Saturday:** Kết Underground, 04 Hung Vuong.
 - **Sunday:** Kết Fai, 138 Do Ba, An Thuong.
 
 If your group arrives after 8:30 PM, these nights are the easiest way to still catch the offer. The rules are the same as on regular days.
@@ -57,7 +57,7 @@ If your group arrives after 8:30 PM, these nights are the easiest way to still c
 
 - **Kết Bar** (04 Phan Ke Binh, Thuan Phuoc, Hai Chau): signature drinks grouped by feeling; good for slow conversation.
 - **Kết High** (3rd floor, 200 Bach Dang): signatures named after Vietnamese regions, 210,000 to 230,000 VND.
-- **Kết Underground** (106 Bach Dang – 04 Hung Vuong): five signatures at one price, 189,000 VND, and a good fit for bigger groups.
+- **Kết Underground** (04 Hung Vuong): five signatures at one price, 189,000 VND, and a good fit for bigger groups.
 - **Kết Fai** (138 Do Ba, An Thuong): kitchen and coffee from 4:00 PM, so you can eat first and order cocktails from 7:00 PM.
 
 For a full comparison read [good cocktail bars in Da Nang](blog/en/great-cocktail-bars-da-nang-ket/). On a tight budget, see [affordable bars in Da Nang for students and friend groups](blog/en/affordable-bars-da-nang-students/). On Fridays there is also a [ladies night in Da Nang at Kết Underground](blog/en/ladies-night-da-nang/).

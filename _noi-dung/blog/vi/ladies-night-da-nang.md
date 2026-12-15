@@ -26,7 +26,7 @@ Bạn đang tìm ladies night Đà Nẵng cho nhóm bạn gái vào tối thứ 
 - **Giờ:** 19:30 – 22:30.
 - **Ưu đãi:** mua 1 tặng 1 cocktail cho các bạn nữ (poster ghi «Buy 1 get 1 for all ladies»).
 - **Gợi ý nhóm:** poster ghi 3 bạn nữ có thể gọi chung 1 bowl cocktail.
-- **Địa chỉ:** 106 Bạch Đằng – 04 Hùng Vương, Hải Châu, Đà Nẵng.
+- **Địa chỉ:** 04 Hùng Vương, Hải Châu, Đà Nẵng.
 
 Quán còn có DJ trong đêm này. Nếu bạn muốn biết cách áp dụng cụ thể cho nhóm của mình, hãy hỏi nhân viên khi mở order, vì chương trình dành cho các bạn nữ trong bàn.
 
@@ -66,7 +66,7 @@ Tối thứ Sáu thường đông, nên đặt bàn trước qua hotline hoặc 
 
 ### Ladies Night Đà Nẵng ở Kết Underground diễn ra khi nào?
 
-Mỗi thứ Sáu, từ 19:30 đến 22:30, tại 106 Bạch Đằng – 04 Hùng Vương, Hải Châu.
+Mỗi thứ Sáu, từ 19:30 đến 22:30, tại 04 Hùng Vương, Hải Châu.
 
 ### Ưu đãi Ladies Night là gì?
 

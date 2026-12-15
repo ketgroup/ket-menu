@@ -34,7 +34,7 @@ After the meal, or instead of it if you already ate somewhere else, Bach Dang an
 
 Stay on the sidewalk, not in the lane. For a group of friends, pick a landmark that is easy to see and a time after which anyone who cannot find the group just goes home.
 
-Two Ket rooms on this stretch, if you want to sit: Ket High, 3rd floor, 200 Bach Dang, and Ket Underground, 106 Bach Dang – 04 Hung Vuong. Both open the door at 7:00 PM and serve drinks from 7:30 PM to 2:30 AM. The [riverfront bar in Da Nang](blog/en/riverfront-bar-da-nang/) article compares them. This one does not repeat the menus.
+Two Ket rooms on this stretch, if you want to sit: Ket High, 3rd floor, 200 Bach Dang, and Ket Underground, 04 Hung Vuong. Both open the door at 7:00 PM and serve drinks from 7:30 PM to 2:30 AM. The [riverfront bar in Da Nang](blog/en/riverfront-bar-da-nang/) article compares them. This one does not repeat the menus.
 
 A birthday with a big group has its own piece, [birthday bar in Da Nang](blog/en/birthday-bar-da-nang/), including what the venue currently lists as a treat or a jug. Read that when you are hosting a birthday. Do not mix it into a two-person date.
 

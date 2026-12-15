@@ -25,7 +25,7 @@ Extra Happy Hour Da Nang is three nights a week when one Ket bar keeps **Buy 1 r
 The 7:30–8:30 PM window still runs **every day at all four bars**. The "extra" part is the same offer held for one more hour, and only at one bar each night:
 
 - **Wednesday:** Ket High, 3rd floor, 200 Bach Dang, Hai Chau. Until 9:30 PM. The event list marks a DJ for this night.
-- **Saturday:** Ket Underground, 106 Bach Dang – 04 Hung Vuong, Hai Chau. Until 9:30 PM. The event list marks a DJ for this night.
+- **Saturday:** Ket Underground, 04 Hung Vuong, Hai Chau. Until 9:30 PM. The event list marks a DJ for this night.
 - **Sunday:** Ket Fai, 138 Do Ba, An Thuong. Until 9:30 PM. The event list marks a DJ for this night.
 
 The other bars, on those same nights, still stop the offer at 8:30 PM. When the hour ends, nothing further is given away, even if you are still sitting there. Arriving after 9:30 PM at the right bar also means the free round is over.

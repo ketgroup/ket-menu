@@ -34,7 +34,7 @@ Một vài phép lịch sự đơn giản: chào bartender khi ngồi xuống, g
 
 **Muốn ăn tối rồi uống: Kết Fai (K5).** Ở 138 Đỗ Bá, An Thượng, khu phố gần biển Mỹ Khê. Bếp và cà phê 16:00–22:30 (order cuối 22:30), cocktail 19:00–02:30, nên bạn ăn một bữa no rồi ngồi luôn. Thứ Tư và thứ Sáu có các đêm nhảy social, ai đi một mình cũng dễ hoà vào. Menu ở [trang Kết Fai](k5.html).
 
-**Muốn nhạc và năng lượng: Kết Underground (K9).** Ở 106 Bạch Đằng – 04 Hùng Vương, Hải Châu. Thứ Sáu có Ladies Night 19:30–22:30, mua 1 tặng 1 cocktail cho các bạn nữ; thứ Bảy có Extra Happy Hour tới 21:30. Menu ở [trang Kết Underground](k9.html).
+**Muốn nhạc và năng lượng: Kết Underground (K9).** Ở 04 Hùng Vương, Hải Châu. Thứ Sáu có Ladies Night 19:30–22:30, mua 1 tặng 1 cocktail cho các bạn nữ; thứ Bảy có Extra Happy Hour tới 21:30. Menu ở [trang Kết Underground](k9.html).
 
 K1, K2, K9 đón khách từ 19:00, phục vụ đồ uống 19:30–02:30. Giá chưa gồm 5% phí dịch vụ.
 

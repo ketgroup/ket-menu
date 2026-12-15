@@ -59,7 +59,7 @@ Lịch trình Đà Nẵng 3 ngày 2 đêm là độ dài nhiều người chọn
 - Muốn thêm lựa chọn để thay đổi lịch, xem danh sách đầy đủ trong bài [địa điểm du lịch Đà Nẵng](blog/vi/dia-diem-du-lich-da-nang/).
 - Uống có trách nhiệm, đi về bằng xe gọi, không tự lái sau khi uống.
 
-Tối ngày 2 nếu muốn ngồi một ly sau khi xem cầu Rồng, Kết High ở tầng 3, 200 Bạch Đằng và Kết Underground ở 106 Bạch Đằng – 04 Hùng Vương, Hải Châu đều đón khách từ 19:00, phục vụ đồ uống 19:30–02:30. Happy Hour 19:30–20:30 mỗi ngày có Mua 1 round tặng 1 round (cả bàn mỗi người gọi 1 ly; round đầu và round tặng đều phải trong khung giờ; ly tặng chỉ là cocktail, giá không cao hơn ly đã mua). Xem menu ở [trang Kết High](k2.html) và [trang Kết Underground](k9.html). Giá chưa gồm 5% phí dịch vụ.
+Tối ngày 2 nếu muốn ngồi một ly sau khi xem cầu Rồng, Kết High ở tầng 3, 200 Bạch Đằng và Kết Underground ở 04 Hùng Vương, Hải Châu đều đón khách từ 19:00, phục vụ đồ uống 19:30–02:30. Happy Hour 19:30–20:30 mỗi ngày có Mua 1 round tặng 1 round (cả bàn mỗi người gọi 1 ly; round đầu và round tặng đều phải trong khung giờ; ly tặng chỉ là cocktail, giá không cao hơn ly đã mua). Xem menu ở [trang Kết High](k2.html) và [trang Kết Underground](k9.html). Giá chưa gồm 5% phí dịch vụ.
 
 ## Câu hỏi thường gặp
 

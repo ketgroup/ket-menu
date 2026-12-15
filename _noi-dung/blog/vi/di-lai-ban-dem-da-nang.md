@@ -30,7 +30,7 @@ chuan: seo-v1
 
 **21:00, cầu Rồng nếu là thứ Sáu, thứ Bảy hoặc Chủ nhật.** Cổng thông tin du lịch Đà Nẵng (Danang Fantasticity) ghi chương trình phun lửa và nước lúc 21:00 các tối thứ Sáu, thứ Bảy, Chủ nhật và một số dịp lễ lớn. Báo Tuổi Trẻ dẫn lời đơn vị vận hành cầu: chương trình thường khoảng 15 phút, gồm các lượt lửa rồi đến nước, và lịch lễ được thành phố xét từng đợt chứ không phải mọi ngày nghỉ đều có show. Mưa lớn hoặc gió mạnh có thể khiến đêm đó không diễn ra. Đứng trên vỉa hè gần cầu, không đứng giữa làn xe. Cầu bắc qua sông Hàn; bạn không cần mua vé xem theo những nguồn vừa nêu.
 
-**Sau chương trình, Bạch Đằng.** Đường ven sông phía Hải Châu có Kết Underground, 106 Bạch Đằng – 04 Hùng Vương, đón khách từ 19:00, đồ uống 19:30–02:30. Kết High ở tầng 3, 200 Bạch Đằng, cùng khung giờ đồ uống. Hai địa chỉ này là điểm dừng có thật nếu bạn muốn ngồi sau khi xem cầu, không phải danh sách «quán nên tới» của cả thành phố. Menu Underground nằm ở [trang Kết Underground](k9.html).
+**Sau chương trình, Bạch Đằng.** Đường ven sông phía Hải Châu có Kết Underground, 04 Hùng Vương, đón khách từ 19:00, đồ uống 19:30–02:30. Kết High ở tầng 3, 200 Bạch Đằng, cùng khung giờ đồ uống. Hai địa chỉ này là điểm dừng có thật nếu bạn muốn ngồi sau khi xem cầu, không phải danh sách «quán nên tới» của cả thành phố. Menu Underground nằm ở [trang Kết Underground](k9.html).
 
 Lịch sự kiện theo từng thứ trong tuần, nếu bạn muốn đổi chặng cuối, có trong [chỗ đi chơi tối Đà Nẵng](blog/vi/cho-di-choi-toi-da-nang/). Bài [bar ven sông Hàn](blog/vi/bar-ven-song-han-da-nang/) nói rõ hai quán trên Bạch Đằng. Bài [quán bar gần biển Mỹ Khê](blog/vi/quan-bar-gan-bien-my-khe/) nói riêng về An Thượng, để bạn khỏi đọc lại từ đầu.
 

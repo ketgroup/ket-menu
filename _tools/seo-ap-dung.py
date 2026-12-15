@@ -99,7 +99,7 @@ P["k5.html"] = dict(
     path="k5.html", og=ANH_QUAN["k5"], venue="k5")
 P["k9.html"] = dict(
     title="Menu Kết Underground (K9) – Cocktail bar Đà Nẵng, Bạch Đằng",
-    desc="Menu Kết Underground (K9) tại 106 Bạch Đằng – 04 Hùng Vương, Đà Nẵng: cocktail signature, DJ cuối tuần, đón khách từ 19:00, đồ uống 19:30–02:30.",
+    desc="Menu Kết Underground (K9) tại 04 Hùng Vương, Đà Nẵng: cocktail signature, DJ cuối tuần, đón khách từ 19:00, đồ uống 19:30–02:30.",
     path="k9.html", og=ANH_QUAN["k9"], venue="k9")
 P["gioi-thieu.html"] = dict(
     title="Về Kết – Câu chuyện chuỗi cocktail bar Kết Đà Nẵng",

@@ -48,7 +48,7 @@ Kết Fai 开门最早，16:00 就营业，并有自己的厨房。菜单有披�
 
 ## Kết Underground（K9）：有 DJ 的夜晚
 
-- **地址：** 106 Bach Dang – 04 Hung Vuong, Hai Chau, Da Nang。
+- **地址：** 04 Hung Vuong, Hai Chau, Da Nang。
 - **时间：** 19:00 开始迎客，饮品供应时间为 19:30–02:30。
 
 Kết Underground 的标语是“Dammm”。Vietnamese Taste Season 1 菜单有五款特色鸡尾酒，每杯 189,000 越盾：Emerald、Velvet Skyline、Nocture in Violet、Taste Of Home 和 The Green Paradox。人多的话还有 899,000 越盾的 Jug Cocktail。

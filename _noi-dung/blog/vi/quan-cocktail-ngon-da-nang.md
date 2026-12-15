@@ -48,7 +48,7 @@ Quán còn có các đêm nhảy: thứ Tư Wednesday Social (Bachata, Salsa và
 
 ## Kết Underground (K9): đêm có DJ
 
-- **Địa chỉ:** 106 Bạch Đằng – 04 Hùng Vương, Hải Châu, Đà Nẵng.
+- **Địa chỉ:** 04 Hùng Vương, Hải Châu, Đà Nẵng.
 - **Giờ:** đón khách từ 19:00, phục vụ đồ uống 19:30 – 02:30.
 
 Kết Underground có câu giới thiệu «Dammm». Menu Vietnamese Taste Season 1 có 5 ly signature giá 189.000đ: Emerald, Velvet Skyline, Nocture in Violet, Taste Of Home và The Green Paradox. Ngoài ly lẻ còn có Jug Cocktail giá 899.000đ.

@@ -48,7 +48,7 @@ It also has dance nights: Wednesday Social (bachata, salsa, and kizomba) and Fri
 
 ## Kết Underground (K9): a night with a DJ
 
-- **Address:** 106 Bach Dang – 04 Hung Vuong, Hai Chau, Da Nang.
+- **Address:** 04 Hung Vuong, Hai Chau, Da Nang.
 - **Hours:** doors open at 7:00 PM; drinks from 7:30 PM to 2:30 AM.
 
 Kết Underground’s line is “Dammm”. Its Vietnamese Taste Season 1 menu has five signature drinks at 189,000 VND each: Emerald, Velvet Skyline, Nocture in Violet, Taste Of Home, and The Green Paradox. For a group there is also a Jug Cocktail at 899,000 VND.

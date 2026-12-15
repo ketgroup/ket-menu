@@ -51,7 +51,7 @@ chuan: seo-v1
 
 Một cách ghép đơn giản: ngày đầu ở trung tâm và Sơn Trà, ngày thứ hai đi Bà Nà, ngày thứ ba Ngũ Hành Sơn rồi Hội An. Nếu thích ngắm mặt trời lặn, đọc thêm bài [ngắm hoàng hôn Đà Nẵng](blog/vi/ngam-hoang-hon-da-nang/) để chọn chỗ ngồi đẹp.
 
-Sau một ngày đi bộ, nhiều khách muốn ngồi xuống uống một ly ở khu sông Hàn. Hai quán Kết nằm ngay trên Bạch Đằng, gần cầu Rồng và chợ Hàn: Kết High ở tầng 3, 200 Bạch Đằng, và Kết Underground ở 106 Bạch Đằng – 04 Hùng Vương, Hải Châu. Cả hai đón khách từ 19:00, phục vụ đồ uống 19:30–02:30; Happy Hour 19:30–20:30 mỗi ngày có Mua 1 round tặng 1 round (cả bàn mỗi người gọi 1 ly; round đầu và round tặng đều phải trong khung giờ; ly tặng chỉ là cocktail, giá không cao hơn ly đã mua). Xem menu ở [trang Kết High](k2.html) và [trang Kết Underground](k9.html). Giá chưa gồm 5% phí dịch vụ. Đã uống thì gọi xe, không tự lái.
+Sau một ngày đi bộ, nhiều khách muốn ngồi xuống uống một ly ở khu sông Hàn. Hai quán Kết nằm ngay trên Bạch Đằng, gần cầu Rồng và chợ Hàn: Kết High ở tầng 3, 200 Bạch Đằng, và Kết Underground ở 04 Hùng Vương, Hải Châu. Cả hai đón khách từ 19:00, phục vụ đồ uống 19:30–02:30; Happy Hour 19:30–20:30 mỗi ngày có Mua 1 round tặng 1 round (cả bàn mỗi người gọi 1 ly; round đầu và round tặng đều phải trong khung giờ; ly tặng chỉ là cocktail, giá không cao hơn ly đã mua). Xem menu ở [trang Kết High](k2.html) và [trang Kết Underground](k9.html). Giá chưa gồm 5% phí dịch vụ. Đã uống thì gọi xe, không tự lái.
 
 ## Câu hỏi thường gặp
 

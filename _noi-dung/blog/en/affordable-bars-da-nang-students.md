@@ -28,7 +28,7 @@ If you want a night with dancing, Wednesday Social (bachata, salsa, kizomba) and
 
 ## Kết Underground (K9): lower beer prices, better for a late night
 
-- **Address:** 106 Bach Dang – 04 Hung Vuong, Hai Chau.
+- **Address:** 04 Hung Vuong, Hai Chau.
 - **Hours:** doors open at 7:00 PM; drinks from 7:30 PM to 2:30 AM.
 - **Drinks by the glass:** from 50,000 to 490,000 VND, average around 180,000 VND.
 

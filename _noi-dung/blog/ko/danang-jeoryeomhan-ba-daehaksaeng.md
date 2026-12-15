@@ -28,7 +28,7 @@ nhom: quan-bar-gia-re-da-nang-sinh-vien
 
 ## Kết Underground (K9): 맥주가 더 저렴한 늦은 밤
 
-- **주소:** 106 Bach Dang – 04 Hung Vuong, Hai Chau.
+- **주소:** 04 Hung Vuong, Hai Chau.
 - **영업시간:** 오후 7시에 문을 열고, 음료는 오후 7시 30분부터 오전 2시 30분까지.
 - **잔당 음료:** 50,000~490,000동, 평균 약 180,000동.
 

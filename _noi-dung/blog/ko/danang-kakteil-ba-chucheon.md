@@ -48,7 +48,7 @@ Kết Fai는 가장 일찍 오후 4시에 문을 열고, 자체 주방이 있습
 
 ## Kết Underground (K9): DJ가 있는 밤
 
-- **주소:** 106 Bach Dang – 04 Hung Vuong, Hai Chau, Da Nang.
+- **주소:** 04 Hung Vuong, Hai Chau, Da Nang.
 - **영업시간:** 오후 7시에 문을 열고, 음료는 오후 7시 30분부터 오전 2시 30분까지.
 
 Kết Underground의 문구는 “Dammm”입니다. Vietnamese Taste Season 1 메뉴에는 한 잔 189,000동의 시그니처 다섯 가지, Emerald, Velvet Skyline, Nocture in Violet, Taste Of Home, The Green Paradox가 있습니다. 일행이 많다면 899,000동의 Jug Cocktail도 있습니다.

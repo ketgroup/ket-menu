@@ -106,7 +106,7 @@ window.KET_VENUES = {
       "Ly tặng chỉ là cocktail, khách tự chọn; ly đắt hơn thì bù phần chênh; mỗi người so với ly của mình · Hết giờ không tặng thêm · Mỗi bill chọn một: Mua 1 round tặng 1 round hoặc giảm 15%",
       "Giảm 15% cho phi công, tiếp viên, bartender"
     ],
-    address: "106 Bạch Đằng – 04 Hùng Vương, Hải Châu",
+    address: "04 Hùng Vương, Hải Châu",
     /* Link tìm kiếm Google Maps (chưa tìm được link listing riêng) */
     maps: "https://www.google.com/maps/search/?api=1&query=K%E1%BA%BFt+Underground+106+B%E1%BA%A1ch+%C4%90%E1%BA%B1ng+%C4%90%C3%A0+N%E1%BA%B5ng",
     phone: window.KET_HOTLINE.phone,

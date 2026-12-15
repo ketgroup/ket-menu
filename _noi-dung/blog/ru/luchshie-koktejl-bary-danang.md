@@ -48,7 +48,7 @@ Kết Fai открывается раньше всех, в 16:00, и у него
 
 ## Kết Underground (K9): ночь с DJ
 
-- **Адрес:** 106 Bach Dang – 04 Hung Vuong, Hai Chau, Da Nang.
+- **Адрес:** 04 Hung Vuong, Hai Chau, Da Nang.
 - **Часы:** двери открываются в 19:00, напитки подают с 19:30 до 02:30.
 
 Девиз Kết Underground — «Dammm». В меню Vietnamese Taste Season 1 пять авторских напитков по 189 000 донгов: Emerald, Velvet Skyline, Nocture in Violet, Taste Of Home и The Green Paradox. Для компании есть Jug Cocktail за 899 000 донгов.

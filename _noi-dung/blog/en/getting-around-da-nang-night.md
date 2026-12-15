@@ -30,7 +30,7 @@ This is one way to stack an evening, not a required map.
 
 **9:00 PM, Dragon Bridge, on Friday, Saturday or Sunday.** The Da Nang tourism portal, Danang Fantasticity, lists the fire-and-water show at 9:00 PM on Friday, Saturday and Sunday nights, plus some major holidays. Tuoi Tre, quoting the company that operates the bridge, describes a show of about 15 minutes, fire then water, and notes that extra holiday nights are decided case by case rather than assumed for every day off. Heavy rain or strong wind can cancel a night. Stand on the sidewalk near the bridge, not in a traffic lane. The bridge crosses the Han River. The sources above do not describe a ticket for watching.
 
-**After the show, Bach Dang.** On the Hai Chau bank, Ket Underground is at 106 Bach Dang – 04 Hung Vuong, doors at 7:00 PM, drinks 7:30 PM–2:30 AM. Ket High is on the 3rd floor, 200 Bach Dang, with the same drink hours. Those are real seats if you want to sit after the bridge. They are not a ranking of the whole city. The Underground menu is on the [Ket Underground page](k9.html).
+**After the show, Bach Dang.** On the Hai Chau bank, Ket Underground is at 04 Hung Vuong, doors at 7:00 PM, drinks 7:30 PM–2:30 AM. Ket High is on the 3rd floor, 200 Bach Dang, with the same drink hours. Those are real seats if you want to sit after the bridge. They are not a ranking of the whole city. The Underground menu is on the [Ket Underground page](k9.html).
 
 A week of nights, if you want a different last stop, is in the [Da Nang nightlife guide](blog/en/da-nang-nightlife-guide/). The [riverfront bar](blog/en/riverfront-bar-da-nang/) article compares the two Bach Dang rooms. The [bar near My Khe beach](blog/en/bar-near-my-khe-beach/) covers An Thuong so you do not have to reread it here.
 

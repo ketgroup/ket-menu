@@ -36,7 +36,7 @@ The exact content of the birthday item can differ by bar, so when you book, say 
 
 ## Choosing a bar for a big group
 
-- **Kết Underground** (106 Bach Dang – 04 Hung Vuong, Hai Chau): the best fit for large groups. It has a Jug Cocktail at 899,000 VND (Tropical Tower or Dalat Tower), bottle packages with fruit and soft drinks such as Absolut at 1,700,000 VND and Jack Daniel's at 1,999,000, and beer sets with fruit from 450,000.
+- **Kết Underground** (04 Hung Vuong, Hai Chau): the best fit for large groups. It has a Jug Cocktail at 899,000 VND (Tropical Tower or Dalat Tower), bottle packages with fruit and soft drinks such as Absolut at 1,700,000 VND and Jack Daniel's at 1,999,000, and beer sets with fruit from 450,000.
 - **Kết Bar** (04 Phan Ke Binh, Thuan Phuoc, Hai Chau): better for smaller tables with more conversation. Signatures run 189,000 to 219,000 VND.
 - **Kết High** (3rd floor, 200 Bach Dang): for friends who like stories about Vietnamese regions, signatures from 210,000 VND.
 - **Kết Fai** (138 Do Ba, An Thuong): for groups who want to eat first, with pizza, pasta and starters to share.

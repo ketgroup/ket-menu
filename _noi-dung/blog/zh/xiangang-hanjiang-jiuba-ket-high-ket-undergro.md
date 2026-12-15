@@ -1,7 +1,7 @@
 ---
 tieu_de: 岘港韩江酒吧：Kết High 与 Kết Underground
 slug: xiangang-hanjiang-jiuba-ket-high-ket-undergro
-mo_ta: 探索白藤路沿线的岘港韩江酒吧：位于3楼200 Bạch Đằng的Kết High与106 Bạch Đằng – 04 Hùng Vương的Kết Underground。本文对比两店营业时间、酒价、特色特调、Extra Happy Hour与串店路线，帮您选对今晚微醺好去处。价格未含5%服务费。
+mo_ta: 探索白藤路沿线的岘港韩江酒吧：位于3楼200 Bạch Đằng的Kết High与04 Hùng Vương的Kết Underground。本文对比两店营业时间、酒价、特色特调、Extra Happy Hour与串店路线，帮您选对今晚微醺好去处。价格未含5%服务费。
 tu_khoa: 岘港韩江酒吧, 岘港白藤路酒吧, 岘港鸡尾酒吧, 岘港夜生活
 ngay: 2026-12-10
 trang_thai: xuat-ban

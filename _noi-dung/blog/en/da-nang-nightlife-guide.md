@@ -37,7 +37,7 @@ Everyone at the table orders 1 drink.
 
 **Thursday:** a regular night, with the same daily Happy Hour. Kết High or Kết Underground on Bach Dang suit a riverfront table.
 
-**Friday:** Ladies Night at Kết Underground (106 Bach Dang – 04 Hung Vuong, Hai Chau), 7:30 PM – 10:30 PM. The same evening, Kết Fai has Friday Sensual Night: bachata and zouk, 9:30 PM – 11:30 PM, with free entry.
+**Friday:** Ladies Night at Kết Underground (04 Hung Vuong, Hai Chau), 7:30 PM – 10:30 PM. The same evening, Kết Fai has Friday Sensual Night: bachata and zouk, 9:30 PM – 11:30 PM, with free entry.
 
 **Saturday:** a DJ night at Kết Underground, plus Extra Happy Hour until 9:30 PM with the same Buy 1 round get 1 round program. This is often a busy night; booking ahead is wise.
 

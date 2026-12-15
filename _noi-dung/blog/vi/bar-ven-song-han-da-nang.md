@@ -16,14 +16,14 @@ chuan: seo-v1
 
 # Bar ven sông Hàn Đà Nẵng: Kết High và Kết Underground
 
-Bạch Đằng là tuyến đường chạy dọc bờ sông Hàn, và đây cũng là nơi tập trung hai trong bốn quán Kết. Nếu bạn muốn một bar ven sông Hàn Đà Nẵng để đi bộ giữa các quán trong cùng một tối, hãy xem Kết High ở tầng 3 số 200 Bạch Đằng và Kết Underground ở số 106 Bạch Đằng – 04 Hùng Vương. Hai quán đều thuộc quận Hải Châu và có menu rất khác nhau. Bài này so sánh hai quán về giờ, giá, ly nên gọi và lịch sự kiện để bạn chọn đúng nơi cho tối của mình. Giá chưa gồm 5% phí dịch vụ.
+Bạch Đằng là tuyến đường chạy dọc bờ sông Hàn, và đây cũng là nơi tập trung hai trong bốn quán Kết. Nếu bạn muốn một bar ven sông Hàn Đà Nẵng để đi bộ giữa các quán trong cùng một tối, hãy xem Kết High ở tầng 3 số 200 Bạch Đằng và Kết Underground ở số 04 Hùng Vương. Hai quán đều thuộc quận Hải Châu và có menu rất khác nhau. Bài này so sánh hai quán về giờ, giá, ly nên gọi và lịch sự kiện để bạn chọn đúng nơi cho tối của mình. Giá chưa gồm 5% phí dịch vụ.
 
 ![Quầy bar ven sông Hàn Đà Nẵng trên đường Bạch Đằng tại Kết Underground](img/blog/k9-khong-gian-bach-dang.webp "Một góc Kết Underground trên đường Bạch Đằng")
 
 ## Hai quán trên đường Bạch Đằng
 
 - **Kết High (K2):** tầng 3, 200 Bạch Đằng, Hải Châu. Đón khách từ 19:00, phục vụ đồ uống 19:30 – 02:30.
-- **Kết Underground (K9):** 106 Bạch Đằng – 04 Hùng Vương, Hải Châu. Đón khách từ 19:00, phục vụ đồ uống 19:30 – 02:30.
+- **Kết Underground (K9):** 04 Hùng Vương, Hải Châu. Đón khách từ 19:00, phục vụ đồ uống 19:30 – 02:30.
 
 Cả hai quán đều có Happy Hour mỗi ngày 19:30 – 20:30: **mua 1 round tặng 1 round**, cả bàn mỗi người gọi 1 ly.
 
@@ -72,7 +72,7 @@ Cả hai quán nằm trên cùng đường Bạch Đằng, nên bạn có thể 
 
 ### Quán bar nào ở đường Bạch Đằng, Đà Nẵng?
 
-Kết High (tầng 3, 200 Bạch Đằng) và Kết Underground (106 Bạch Đằng – 04 Hùng Vương), cả hai ở Hải Châu.
+Kết High (tầng 3, 200 Bạch Đằng) và Kết Underground (04 Hùng Vương), cả hai ở Hải Châu.
 
 ### Hai quán mở cửa lúc mấy giờ?
 

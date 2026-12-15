@@ -47,7 +47,7 @@ Tháng 10 đến tháng 12 là mùa mưa ở Đà Nẵng. Ngày mây dày phía 
 
 Một lịch đơn giản: khoảng 16:00 ra Xuân Thiều hoặc Nam Ô, ngắm hoàng hôn, ăn tối gần đó rồi về trung tâm. Hoặc ở lại khu sông Hàn: đi bộ Bạch Đằng lúc chiều, ăn tối, rồi xem cầu Rồng nếu là tối có chương trình. Chi tiết về cầu Rồng và cách gọi xe nằm ở bài [đi lại ban đêm Đà Nẵng](blog/vi/di-lai-ban-dem-da-nang/).
 
-Nếu muốn ngồi tiếp sau khi trời tối, hai quán Kết nằm ngay trên Bạch Đằng: Kết High ở tầng 3, 200 Bạch Đằng, và Kết Underground ở 106 Bạch Đằng – 04 Hùng Vương, Hải Châu. Cả hai đón khách từ 19:00, phục vụ đồ uống 19:30–02:30. Happy Hour 19:30–20:30 mỗi ngày có chương trình Mua 1 round tặng 1 round (cả bàn mỗi người gọi 1 ly; round đầu và round tặng đều trong khung giờ; ly tặng chỉ là cocktail, giá không cao hơn ly đã mua). Xem menu ở [trang Kết High](k2.html) và [trang Kết Underground](k9.html); so sánh hai quán ở bài [bar ven sông Hàn Đà Nẵng](blog/vi/bar-ven-song-han-da-nang/). Giá chưa gồm 5% phí dịch vụ. Đã uống thì gọi xe, không tự lái.
+Nếu muốn ngồi tiếp sau khi trời tối, hai quán Kết nằm ngay trên Bạch Đằng: Kết High ở tầng 3, 200 Bạch Đằng, và Kết Underground ở 04 Hùng Vương, Hải Châu. Cả hai đón khách từ 19:00, phục vụ đồ uống 19:30–02:30. Happy Hour 19:30–20:30 mỗi ngày có chương trình Mua 1 round tặng 1 round (cả bàn mỗi người gọi 1 ly; round đầu và round tặng đều trong khung giờ; ly tặng chỉ là cocktail, giá không cao hơn ly đã mua). Xem menu ở [trang Kết High](k2.html) và [trang Kết Underground](k9.html); so sánh hai quán ở bài [bar ven sông Hàn Đà Nẵng](blog/vi/bar-ven-song-han-da-nang/). Giá chưa gồm 5% phí dịch vụ. Đã uống thì gọi xe, không tự lái.
 
 ## Câu hỏi thường gặp
 

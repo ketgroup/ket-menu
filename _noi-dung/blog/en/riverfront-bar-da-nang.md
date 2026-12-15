@@ -16,14 +16,14 @@ chuan: seo-v1
 
 # Riverfront bar Da Nang: Kết High and Kết Underground
 
-Bach Dang is the street that runs along the Han River, and it is where two of the four Kết bars sit. If you want a riverfront bar Da Nang evening where you can stroll between venues, look at Kết High on the 3rd floor of 200 Bach Dang and Kết Underground at 106 Bach Dang – 04 Hung Vuong. Both are in Hai Chau district and the two menus are very different. This guide compares them on hours, prices, which drink to order and the weekly schedule, so you can pick the right one for your night. Prices exclude the 5% service charge.
+Bach Dang is the street that runs along the Han River, and it is where two of the four Kết bars sit. If you want a riverfront bar Da Nang evening where you can stroll between venues, look at Kết High on the 3rd floor of 200 Bach Dang and Kết Underground at 04 Hung Vuong. Both are in Hai Chau district and the two menus are very different. This guide compares them on hours, prices, which drink to order and the weekly schedule, so you can pick the right one for your night. Prices exclude the 5% service charge.
 
 ![Riverfront bar Da Nang on Bach Dang street, the bar at Kết Underground](img/blog/k9-khong-gian-bach-dang.webp "A corner of Kết Underground on Bach Dang street")
 
 ## The two bars on Bach Dang
 
 - **Kết High (K2):** 3rd floor, 200 Bach Dang, Hai Chau. Welcomes guests from 7:00 PM, drinks 7:30 PM – 2:30 AM.
-- **Kết Underground (K9):** 106 Bach Dang – 04 Hung Vuong, Hai Chau. Welcomes guests from 7:00 PM, drinks 7:30 PM – 2:30 AM.
+- **Kết Underground (K9):** 04 Hung Vuong, Hai Chau. Welcomes guests from 7:00 PM, drinks 7:30 PM – 2:30 AM.
 
 Both bars run the daily happy hour from 7:30 to 8:30 PM: **buy 1 round get 1 round**, everyone at the table orders 1 drink.
 
@@ -72,7 +72,7 @@ Both bars are on the same street, so you can start at one and finish at the othe
 
 ### Which bars are on Bach Dang street in Da Nang?
 
-Kết High (3rd floor, 200 Bach Dang) and Kết Underground (106 Bach Dang – 04 Hung Vuong), both in Hai Chau.
+Kết High (3rd floor, 200 Bach Dang) and Kết Underground (04 Hung Vuong), both in Hai Chau.
 
 ### What time do they open?
 

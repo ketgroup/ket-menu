@@ -28,7 +28,7 @@ Muốn tối có nhảy thì thứ Tư có Wednesday Social (bachata, salsa, kiz
 
 ## Kết Underground (K9): bia thấp hơn, hợp đêm muộn
 
-- **Địa chỉ:** 106 Bạch Đằng – 04 Hùng Vương, Hải Châu.
+- **Địa chỉ:** 04 Hùng Vương, Hải Châu.
 - **Giờ:** đón khách từ 19:00, phục vụ đồ uống 19:30 – 02:30.
 - **Giá đồ uống bán ly:** từ 50.000đ đến 490.000đ, trung bình khoảng 180.000đ.
 

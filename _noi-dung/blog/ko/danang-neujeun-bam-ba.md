@@ -25,7 +25,7 @@ chuan: seo-v1
 - **Kết Bar (K1):** 04 Phan Kế Bính, Thuận Phước, Hải Châu. 19:00부터 손님을 받고 음료는 19:30부터 02:30까지. 메뉴: [Kết Bar 페이지](k1.html).
 - **Kết High (K2):** 200 Bạch Đằng 3층, Hải Châu. 19:00부터 손님을 받고 음료는 19:30부터 02:30까지. 메뉴: [Kết High 페이지](k2.html).
 - **Kết Fai (K5):** 138 Đỗ Bá, An Thượng. 주방과 커피 16:00부터 22:30까지(마지막 주문 22:30), 칵테일 19:00부터 02:30까지. 메뉴: [Kết Fai 페이지](k5.html).
-- **Kết Underground (K9):** 106 Bạch Đằng – 04 Hùng Vương, Hải Châu. 19:00부터 손님을 받고 음료는 19:30부터 02:30까지. 메뉴: [Kết Underground 페이지](k9.html).
+- **Kết Underground (K9):** 04 Hùng Vương, Hải Châu. 19:00부터 손님을 받고 음료는 19:30부터 02:30까지. 메뉴: [Kết Underground 페이지](k9.html).
 
 K1, K2, K9는 한강 근처 하이쩌우에 있습니다. Kết Fai는 미케 해변 근처 동네인 안트엉에 있습니다. 각 가게의 구글 지도 길찾기 버튼은 이 글 맨 아래에 있습니다.
 

@@ -25,7 +25,7 @@ Extra Happy Hour Đà Nẵng là ba tối trong tuần một quán Kết kéo d�
 Khung 19:30–20:30 vẫn chạy **mỗi ngày ở cả bốn quán**. Phần «extra» chỉ là kéo cùng chương trình thêm một tiếng, và chỉ ở một quán mỗi tối:
 
 - **Thứ Tư:** Kết High, tầng 3, 200 Bạch Đằng, Hải Châu. Tới 21:30. Lịch sự kiện ghi đêm này có DJ.
-- **Thứ Bảy:** Kết Underground, 106 Bạch Đằng – 04 Hùng Vương, Hải Châu. Tới 21:30. Lịch ghi đêm này có DJ.
+- **Thứ Bảy:** Kết Underground, 04 Hùng Vương, Hải Châu. Tới 21:30. Lịch ghi đêm này có DJ.
 - **Chủ nhật:** Kết Fai, 138 Đỗ Bá, An Thượng. Tới 21:30. Lịch ghi đêm này có DJ.
 
 Các quán còn lại trong những tối đó vẫn chỉ có khung 19:30–20:30. Hết giờ thì không tặng thêm, dù bạn đang ngồi. Đến sau 21:30 ở đúng quán của đêm đó cũng không còn round tặng.

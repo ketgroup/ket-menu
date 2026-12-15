@@ -26,7 +26,7 @@ Planning a Friday with your girlfriends and searching for ladies night Da Nang o
 - **Time:** 7:30 PM – 10:30 PM.
 - **Offer:** buy 1 get 1 cocktail for all ladies (as written on the poster).
 - **Group idea:** the poster also shows 3 ladies sharing 1 bowl cocktail.
-- **Address:** 106 Bach Dang – 04 Hung Vuong, Hai Chau, Da Nang.
+- **Address:** 04 Hung Vuong, Hai Chau, Da Nang.
 
 There is a DJ on the night. If you want to know exactly how the offer applies to your group, ask the staff when your order is opened, because the offer is for the ladies at the table.
 
@@ -66,7 +66,7 @@ Fridays are busy, so book ahead by hotline or Zalo (same number). Browse the [K�
 
 ### When is ladies night at Kết Underground?
 
-Every Friday from 7:30 PM to 10:30 PM, at 106 Bach Dang – 04 Hung Vuong, Hai Chau.
+Every Friday from 7:30 PM to 10:30 PM, at 04 Hung Vuong, Hai Chau.
 
 ### What is the ladies night offer?
 

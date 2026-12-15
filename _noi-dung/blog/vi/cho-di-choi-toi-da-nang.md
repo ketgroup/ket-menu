@@ -37,7 +37,7 @@ Cả bàn mỗi người gọi 1 ly.
 
 **Thứ Năm:** đêm thường, Happy Hour như mọi ngày. Kết High hoặc Kết Underground trên Bạch Đằng hợp nếu muốn ngồi ven sông.
 
-**Thứ Sáu:** Ladies Night tại Kết Underground (106 Bạch Đằng – 04 Hùng Vương, Hải Châu), 19:30 – 22:30. Cùng tối, Kết Fai có Friday Sensual Night: bachata và zouk, 21:30 – 23:30, vào cửa miễn phí.
+**Thứ Sáu:** Ladies Night tại Kết Underground (04 Hùng Vương, Hải Châu), 19:30 – 22:30. Cùng tối, Kết Fai có Friday Sensual Night: bachata và zouk, 21:30 – 23:30, vào cửa miễn phí.
 
 **Thứ Bảy:** đêm DJ tại Kết Underground, và Extra Happy Hour tới 21:30 với cùng chương trình Mua 1 round tặng 1 round. Đây thường là tối đông; nên đặt bàn trước.
 

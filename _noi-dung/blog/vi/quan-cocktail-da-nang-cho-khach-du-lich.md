@@ -39,7 +39,7 @@ Kết High nằm trên Bạch Đằng, con đường nhiều khách đã đi bu�
 
 ## Kết Underground (K9): khuya hơn, có đêm DJ
 
-- **Địa chỉ:** 106 Bạch Đằng – 04 Hùng Vương, Hải Châu.
+- **Địa chỉ:** 04 Hùng Vương, Hải Châu.
 - **Giờ:** đón khách từ 19:00, phục vụ đồ uống 19:30 – 02:30.
 - **Giá đồ uống:** từ 50.000đ đến 490.000đ một ly, trung bình khoảng 180.000đ. Bia Huda 50.000đ, Budweiser 70.000đ. Ly signature 189.000đ.
 

@@ -59,7 +59,7 @@ A Da Nang 3 day itinerary is the length many people choose for a first visit: en
 - For more options to swap in, see the full list in [Da Nang tourist attractions](blog/en/da-nang-tourist-attractions/).
 - Drink responsibly, get home by ride-hailing and never drive after drinking.
 
-On the evening of day 2, if you want a drink after Dragon Bridge, Kết High on the 3rd floor of 200 Bạch Đằng and Kết Underground at 106 Bạch Đằng – 04 Hùng Vương, Hải Châu both open their doors at 7:00 PM and serve drinks 7:30 PM to 2:30 AM. Happy Hour runs 7:30 to 8:30 PM daily with Buy 1 round get 1 round (everyone at the table orders one drink; the first round and the free round must both fall within the time window; the free drink is a cocktail only, priced no higher than the one you bought). See the menus on the [Kết High page](k2.html) and the [Kết Underground page](k9.html). Prices exclude a 5% service charge.
+On the evening of day 2, if you want a drink after Dragon Bridge, Kết High on the 3rd floor of 200 Bạch Đằng and Kết Underground at 04 Hùng Vương, Hải Châu both open their doors at 7:00 PM and serve drinks 7:30 PM to 2:30 AM. Happy Hour runs 7:30 to 8:30 PM daily with Buy 1 round get 1 round (everyone at the table orders one drink; the first round and the free round must both fall within the time window; the free drink is a cocktail only, priced no higher than the one you bought). See the menus on the [Kết High page](k2.html) and the [Kết Underground page](k9.html). Prices exclude a 5% service charge.
 
 ## Frequently asked questions
 

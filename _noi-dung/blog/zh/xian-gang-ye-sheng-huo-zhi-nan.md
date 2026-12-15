@@ -37,7 +37,7 @@ nhom: cho-di-choi-toi-da-nang
 
 **周四：** 普通的一晚，仍有每日欢乐时光。想坐河边，白藤路上的 Kết High 或 Kết Underground 都合适。
 
-**周五：** Kết Underground（106 Bach Dang – 04 Hung Vuong, Hai Chau）的 Ladies Night，19:30–22:30。同一晚，Kết Fai 有 Friday Sensual Night：巴恰塔与祖克，21:30–23:30，免费入场。
+**周五：** Kết Underground（04 Hung Vuong, Hai Chau）的 Ladies Night，19:30–22:30。同一晚，Kết Fai 有 Friday Sensual Night：巴恰塔与祖克，21:30–23:30，免费入场。
 
 **周六：** Kết Underground 的 DJ 之夜，以及延长到 21:30 的 Extra Happy Hour，活动同样是 Buy 1 round get 1 round。这通常是比较忙的一晚，建议提前订位。
 

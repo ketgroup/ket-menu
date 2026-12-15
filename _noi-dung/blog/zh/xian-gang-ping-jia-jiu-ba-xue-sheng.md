@@ -28,7 +28,7 @@ nhom: quan-bar-gia-re-da-nang-sinh-vien
 
 ## Kết Underground（K9）：啤酒更便宜，适合晚一点
 
-- **地址：** 106 Bach Dang – 04 Hung Vuong, Hai Chau。
+- **地址：** 04 Hung Vuong, Hai Chau。
 - **时间：** 19:00 开始迎客，饮品供应时间为 19:30–02:30。
 - **按杯售卖的饮品：** 50,000–490,000 越盾，平均约 180,000 越盾。
 

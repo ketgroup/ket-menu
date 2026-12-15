@@ -34,7 +34,7 @@ A few simple courtesies: say hello when you sit down, order when the bartender's
 
 **Dinner first, then drinks: Kết Fai (K5).** At 138 Đỗ Bá, An Thượng, the neighbourhood near My Khe Beach. Kitchen and coffee run 4:00 to 10:30 PM (last order 10:30 PM) and cocktails 7:00 PM to 2:30 AM, so you can eat a proper meal and stay on. Wednesday and Friday have social dance nights, which are easy to join on your own. Menu on the [Kết Fai page](k5.html).
 
-**Music and energy: Kết Underground (K9).** At 106 Bạch Đằng – 04 Hùng Vương, Hải Châu. Friday is Ladies Night from 7:30 to 10:30 PM, buy 1 get 1 cocktail for women; Saturday has Extra Happy Hour until 9:30 PM. Menu on the [Kết Underground page](k9.html).
+**Music and energy: Kết Underground (K9).** At 04 Hùng Vương, Hải Châu. Friday is Ladies Night from 7:30 to 10:30 PM, buy 1 get 1 cocktail for women; Saturday has Extra Happy Hour until 9:30 PM. Menu on the [Kết Underground page](k9.html).
 
 K1, K2 and K9 open their doors at 7:00 PM and serve drinks 7:30 PM to 2:30 AM. Prices exclude a 5% service charge.
 

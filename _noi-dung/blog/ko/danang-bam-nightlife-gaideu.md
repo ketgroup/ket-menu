@@ -37,7 +37,7 @@ nhom: cho-di-choi-toi-da-nang
 
 **목요일:** 평범한 밤이며 매일 해피아워가 있습니다. 강변 테이블이라면 백당의 Kết High나 Kết Underground가 어울립니다.
 
-**금요일:** Kết Underground(106 Bach Dang – 04 Hung Vuong, Hai Chau)의 Ladies Night, 오후 7시 30분~10시 30분. 같은 저녁 Kết Fai에서는 Friday Sensual Night(바차타와 죽, 오후 9시 30분~11시 30분)이 입장 무료로 열립니다.
+**금요일:** Kết Underground(04 Hung Vuong, Hai Chau)의 Ladies Night, 오후 7시 30분~10시 30분. 같은 저녁 Kết Fai에서는 Friday Sensual Night(바차타와 죽, 오후 9시 30분~11시 30분)이 입장 무료로 열립니다.
 
 **토요일:** Kết Underground의 DJ 나이트, 그리고 같은 Buy 1 round get 1 round를 오후 9시 30분까지 하는 Extra Happy Hour. 붐비는 밤이 많으니 미리 예약하는 것이 좋습니다.
 

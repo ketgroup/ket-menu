@@ -34,7 +34,7 @@ Sau bữa ăn, hoặc thay cho bữa ăn nếu bạn đã ăn ở chỗ khác, d
 
 Đứng trên vỉa hè, không trên lòng đường. Với nhóm bạn, hẹn một cột mốc dễ thấy (đầu cầu, một quán đã thống nhất) và một giờ ai không thấy tin thì tự về, khỏi đứng chờ giữa đám đông mãi.
 
-Hai quán Kết trên cung này, nếu cả nhóm muốn ngồi: Kết High, tầng 3, 200 Bạch Đằng, và Kết Underground, 106 Bạch Đằng – 04 Hùng Vương. Cả hai đón khách từ 19:00, đồ uống 19:30–02:30. Bài [bar ven sông Hàn Đà Nẵng](blog/vi/bar-ven-song-han-da-nang/) so sánh hai quán đó. Bài này không lặp lại thực đơn.
+Hai quán Kết trên cung này, nếu cả nhóm muốn ngồi: Kết High, tầng 3, 200 Bạch Đằng, và Kết Underground, 04 Hùng Vương. Cả hai đón khách từ 19:00, đồ uống 19:30–02:30. Bài [bar ven sông Hàn Đà Nẵng](blog/vi/bar-ven-song-han-da-nang/) so sánh hai quán đó. Bài này không lặp lại thực đơn.
 
 Sinh nhật đi cả nhóm có bài riêng, [sinh nhật ở bar Đà Nẵng](blog/vi/sinh-nhat-o-bar-da-nang/), gồm những món quán đang ghi là quà hoặc jug. Đọc bài đó khi bạn tổ chức sinh nhật, đừng trộn với một buổi hẹn hai người.
 

@@ -52,7 +52,7 @@ Ví dụ này chỉ để dễ hình dung cách tính; bill thực tế phụ th
 Ba tối trong tuần, một quán kéo giờ Happy Hour lên tới 21:30 với cùng chương trình mua 1 round tặng 1 round:
 
 - **Thứ Tư:** Kết High, tầng 3, 200 Bạch Đằng.
-- **Thứ Bảy:** Kết Underground, 106 Bạch Đằng – 04 Hùng Vương.
+- **Thứ Bảy:** Kết Underground, 04 Hùng Vương.
 - **Chủ nhật:** Kết Fai, 138 Đỗ Bá, An Thượng.
 
 Nếu nhóm bạn đến muộn hơn 20:30, ba tối này là cơ hội tốt để vẫn kịp chương trình. Cả bàn mỗi người gọi 1 ly, luật ly tặng giống như ngày thường.
@@ -61,7 +61,7 @@ Nếu nhóm bạn đến muộn hơn 20:30, ba tối này là cơ hội tốt đ
 
 - **Kết Bar (04 Phan Kế Bính, Thuận Phước, Hải Châu):** ly signature chia theo cảm xúc, hợp cuộc trò chuyện chậm. Mở cửa đón khách từ 19:00, phục vụ đồ uống 19:30 – 02:30.
 - **Kết High (tầng 3, 200 Bạch Đằng):** ly signature theo vùng miền Việt Nam, giá 210.000đ – 230.000đ.
-- **Kết Underground (106 Bạch Đằng – 04 Hùng Vương):** 5 ly signature đồng giá 189.000đ, hợp nhóm đông.
+- **Kết Underground (04 Hùng Vương):** 5 ly signature đồng giá 189.000đ, hợp nhóm đông.
 - **Kết Fai (138 Đỗ Bá, An Thượng):** có bếp và cà phê từ 16:00, ăn nhẹ trước rồi gọi cocktail từ 19:00.
 
 Muốn xem thêm quán nào hợp với gu của bạn, đọc [quán cocktail ngon Đà Nẵng: 4 quán Kết](blog/vi/quan-cocktail-ngon-da-nang/). Đi theo nhóm bạn và ngân sách vừa phải thì xem [quán bar giá rẻ Đà Nẵng cho nhóm bạn](blog/vi/quan-bar-gia-re-da-nang-cho-nhom-ban/). Tối thứ Sáu có thêm [ladies night Đà Nẵng ở Kết Underground](blog/vi/ladies-night-da-nang/).

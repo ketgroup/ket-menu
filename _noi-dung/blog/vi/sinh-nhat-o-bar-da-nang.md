@@ -36,7 +36,7 @@ Nội dung cụ thể của mục sinh nhật có thể khác nhau tuỳ quán, 
 
 ## Chọn quán cho nhóm đông
 
-- **Kết Underground (106 Bạch Đằng – 04 Hùng Vương, Hải Châu):** hợp nhóm đông nhất. Có Jug Cocktail 899.000đ (Tropical Tower hoặc Dalat Tower), các gói rượu kèm trái cây và nước ngọt như Absolut 1.700.000đ, Jack Daniel's 1.999.000đ, và bia theo lốc kèm trái cây từ 450.000đ.
+- **Kết Underground (04 Hùng Vương, Hải Châu):** hợp nhóm đông nhất. Có Jug Cocktail 899.000đ (Tropical Tower hoặc Dalat Tower), các gói rượu kèm trái cây và nước ngọt như Absolut 1.700.000đ, Jack Daniel's 1.999.000đ, và bia theo lốc kèm trái cây từ 450.000đ.
 - **Kết Bar (04 Phan Kế Bính, Thuận Phước, Hải Châu):** hợp nhóm nhỏ, nói chuyện nhiều. Ly signature từ 189.000đ đến 219.000đ.
 - **Kết High (tầng 3, 200 Bạch Đằng):** hợp nhóm bạn thích kể chuyện về các vùng miền, ly signature từ 210.000đ.
 - **Kết Fai (138 Đỗ Bá, An Thượng):** hợp nhóm muốn ăn trước, có pizza, pasta và món khai vị chia nhau.

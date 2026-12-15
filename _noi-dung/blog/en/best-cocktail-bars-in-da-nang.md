@@ -39,7 +39,7 @@ Kết High sits on Bach Dang, the riverfront street many travelers already use i
 
 ## Kết Underground (K9): later, with a DJ night
 
-- **Address:** 106 Bach Dang – 04 Hung Vuong, Hai Chau.
+- **Address:** 04 Hung Vuong, Hai Chau.
 - **Hours:** doors open at 7:00 PM; drinks from 7:30 PM to 2:30 AM.
 - **Drink prices:** from 50,000 to 490,000 VND a glass, average around 180,000 VND. A Huda beer is 50,000 VND; a Budweiser is 70,000 VND. Signature cocktails are 189,000 VND.
 

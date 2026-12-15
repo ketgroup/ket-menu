@@ -37,7 +37,7 @@ nhom: cho-di-choi-toi-da-nang
 
 **Четверг:** обычный вечер с ежедневным Happy Hour. Для стола у реки подойдут Kết High или Kết Underground на Бать Данг.
 
-**Пятница:** Ladies Night в Kết Underground (106 Bach Dang – 04 Hung Vuong, Hai Chau), 19:30–22:30. В тот же вечер в Kết Fai — Friday Sensual Night: бачата и зук, 21:30–23:30, вход свободный.
+**Пятница:** Ladies Night в Kết Underground (04 Hung Vuong, Hai Chau), 19:30–22:30. В тот же вечер в Kết Fai — Friday Sensual Night: бачата и зук, 21:30–23:30, вход свободный.
 
 **Суббота:** вечер с DJ в Kết Underground и Extra Happy Hour до 21:30 по той же программе Buy 1 round get 1 round. Обычно людно, так что лучше забронировать заранее.
 

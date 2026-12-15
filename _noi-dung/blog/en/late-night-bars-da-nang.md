@@ -25,7 +25,7 @@ Late night bars Da Nang is what many people search for after 11:00 PM: just off 
 - **Kết Bar (K1):** 04 Phan Kế Bính, Thuận Phước, Hải Châu. Doors open 7:00 PM, drinks 7:30 PM – 2:30 AM. Menu: [Kết Bar page](k1.html).
 - **Kết High (K2):** 3rd floor, 200 Bạch Đằng, Hải Châu. Doors open 7:00 PM, drinks 7:30 PM – 2:30 AM. Menu: [Kết High page](k2.html).
 - **Kết Fai (K5):** 138 Đỗ Bá, An Thượng. Kitchen and coffee 4:00 – 10:30 PM (last order 10:30 PM), cocktails 7:00 PM – 2:30 AM. Menu: [Kết Fai page](k5.html).
-- **Kết Underground (K9):** 106 Bạch Đằng – 04 Hùng Vương, Hải Châu. Doors open 7:00 PM, drinks 7:30 PM – 2:30 AM. Menu: [Kết Underground page](k9.html).
+- **Kết Underground (K9):** 04 Hùng Vương, Hải Châu. Doors open 7:00 PM, drinks 7:30 PM – 2:30 AM. Menu: [Kết Underground page](k9.html).
 
 K1, K2 and K9 are in Hải Châu near the Han River. Kết Fai is in An Thượng, the neighbourhood near My Khe beach. Google Maps direction buttons for each bar are at the end of this article.
 

@@ -25,7 +25,7 @@ Quán bar mở khuya Đà Nẵng là câu nhiều người hỏi sau 23:00: vừ
 - **Kết Bar (K1):** 04 Phan Kế Bính, Thuận Phước, Hải Châu. Đón khách từ 19:00, phục vụ đồ uống 19:30–02:30. Menu: [trang Kết Bar](k1.html).
 - **Kết High (K2):** tầng 3, 200 Bạch Đằng, Hải Châu. Đón khách từ 19:00, phục vụ đồ uống 19:30–02:30. Menu: [trang Kết High](k2.html).
 - **Kết Fai (K5):** 138 Đỗ Bá, An Thượng. Bếp và cà phê 16:00–22:30 (order cuối 22:30), cocktail 19:00–02:30. Menu: [trang Kết Fai](k5.html).
-- **Kết Underground (K9):** 106 Bạch Đằng – 04 Hùng Vương, Hải Châu. Đón khách từ 19:00, phục vụ đồ uống 19:30–02:30. Menu: [trang Kết Underground](k9.html).
+- **Kết Underground (K9):** 04 Hùng Vương, Hải Châu. Đón khách từ 19:00, phục vụ đồ uống 19:30–02:30. Menu: [trang Kết Underground](k9.html).
 
 Ba quán K1, K2, K9 ở Hải Châu, gần sông Hàn. Kết Fai ở An Thượng, khu phố gần biển Mỹ Khê. Nút chỉ đường Google Maps cho từng quán nằm ở cuối bài.
 

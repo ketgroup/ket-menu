@@ -34,7 +34,7 @@ chuan: seo-v1
 
 차도가 아니라 인도에 서십시오. 친구 무리라면 눈에 띄는 랜드마크와, 그 시각이 지나면 못 찾은 사람은 그냥 집에 가는 시간을 정하십시오.
 
-앉고 싶을 때의 이 구간에 있는 두 Kết는 Kết High(200 Bach Dang 3층)와 Kết Underground(106 Bach Dang – 04 Hung Vuong)입니다. 둘 다 문은 19:00, 음료는 19:30–02:30입니다. 두 공간을 고르는 감각은 [다낭 칵테일 바 추천](blog/ko/danang-kakteil-ba-chucheon/)을 보십시오. 이 글은 메뉴를 반복하지 않습니다.
+앉고 싶을 때의 이 구간에 있는 두 Kết는 Kết High(200 Bach Dang 3층)와 Kết Underground(04 Hung Vuong)입니다. 둘 다 문은 19:00, 음료는 19:30–02:30입니다. 두 공간을 고르는 감각은 [다낭 칵테일 바 추천](blog/ko/danang-kakteil-ba-chucheon/)을 보십시오. 이 글은 메뉴를 반복하지 않습니다.
 
 생일로 큰 무리를 부르는 일은 이 글의 범위 밖입니다. 두 사람의 데이트와 섞지 마십시오. 시그니처 잔의 이름 방식은 [다낭 시그니처 칵테일](blog/ko/danang-sigeuniceo-kakteil/)에 있습니다. 그룹 이름이 기분으로 되어 있어도, 그것은 가게의 분류이지 데이트의 심리 검사가 아닙니다.
 
