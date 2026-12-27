@@ -1,7 +1,7 @@
 ---
 tieu_de: Bar ven sông Hàn Đà Nẵng: Kết High và Kết Underground
 slug: bar-ven-song-han-da-nang
-mo_ta: Bar ven sông Hàn Đà Nẵng trên đường Bạch Đằng: Kết High tầng 3 số 200 và Kết Underground số 106, giờ mở cửa, giá ly, Extra Happy Hour và cách đi giữa hai quán.
+mo_ta: Bar ven sông Hàn Đà Nẵng: Kết High tầng 3 số 200 Bạch Đằng và Kết Underground ở 04 Hùng Vương, giờ mở cửa, giá ly, Extra Happy Hour và cách đi giữa hai quán.
 tu_khoa: bar ven sông Hàn Đà Nẵng, quán bar đường Bạch Đằng, cocktail Bạch Đằng Đà Nẵng, bar Hải Châu
 ngay: 2026-12-07
 trang_thai: xuat-ban

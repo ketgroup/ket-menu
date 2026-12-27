@@ -1,7 +1,7 @@
 ---
 tieu_de: Riverfront bar Da Nang: Kết High and Kết Underground
 slug: riverfront-bar-da-nang
-mo_ta: Riverfront bar Da Nang on Bach Dang street: Kết High (3rd floor, no. 200) and Kết Underground (no. 106). Hours, prices, signature drinks and Extra Happy Hour.
+mo_ta: Riverfront bar Da Nang: Kết High (3rd floor, 200 Bach Dang) and Kết Underground (04 Hung Vuong). Hours, prices, signature drinks and Extra Happy Hour.
 tu_khoa: riverfront bar Da Nang, Bach Dang street bar, Han River cocktail bar Da Nang, Hai Chau bar
 ngay: 2026-12-07
 trang_thai: xuat-ban

@@ -108,7 +108,7 @@ window.KET_VENUES = {
     ],
     address: "04 Hùng Vương, Hải Châu",
     /* Link tìm kiếm Google Maps (chưa tìm được link listing riêng) */
-    maps: "https://www.google.com/maps/search/?api=1&query=K%E1%BA%BFt+Underground+106+B%E1%BA%A1ch+%C4%90%E1%BA%B1ng+%C4%90%C3%A0+N%E1%BA%B5ng",
+    maps: "https://www.google.com/maps/search/?api=1&query=K%E1%BA%BFt+Underground+04+H%C3%B9ng+V%C6%B0%C6%A1ng+%C4%90%C3%A0+N%E1%BA%B5ng",
     phone: window.KET_HOTLINE.phone,
     phoneDisplay: window.KET_HOTLINE.phoneDisplay,
   },
