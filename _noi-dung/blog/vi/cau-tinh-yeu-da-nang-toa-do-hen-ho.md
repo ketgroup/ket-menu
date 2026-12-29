@@ -5,7 +5,7 @@ mo_ta: Cầu Tình Yêu Đà Nẵng là tọa độ hẹn hò lý tưởng về 
 tu_khoa: Cầu Tình Yêu Đà Nẵng, cầu khóa tình yêu, cầu Tình Yêu sông Hàn, địa điểm hẹn hò Đà Nẵng
 ngay: 2026-12-29
 trang_thai: xuat-ban
-anh: img/blog/k2-menu-vietnamese-taste.webp
+anh: img/blog/ket-mkt-20261211-b83c3740.webp
 anh_alt: Cầu Tình Yêu Đà Nẵng lung linh ánh đèn về đêm bên bờ sông Hàn
 x_default: en
 nhom: cau-tinh-yeu-da-nang-ngam-song-han
@@ -19,7 +19,7 @@ chuan: seo-v1
 
 Trải nghiệm đi dạo bước tại **Cầu Tình Yêu Đà Nẵng** mang đến không khí lãng mạn và thảnh thơi rất riêng cho các cặp đôi hay nhóm bạn khi màn đêm buông xuống. Nằm ngay bên bờ sông Hàn êm đềm, nơi đây sở hữu góc nhìn thoáng đãng hướng về những cây cầu biểu tượng cùng ánh đèn lấp lánh phản chiếu trên mặt nước. Buổi tối chính là thời điểm tuyệt vời nhất để bạn cùng người thương tận hưởng làn gió mát lành và ghi lại những khoảnh khắc đáng nhớ.
 
-![Cầu Tình Yêu Đà Nẵng lung linh ánh đèn về đêm bên bờ sông Hàn](img/blog/k2-menu-vietnamese-taste.webp "Cầu Tình Yêu Đà Nẵng về đêm")
+![Cầu Tình Yêu Đà Nẵng lung linh ánh đèn về đêm bên bờ sông Hàn](img/blog/ket-mkt-20261211-b83c3740.webp "Cầu Tình Yêu Đà Nẵng về đêm")
 
 ## Vẻ đẹp lãng mạn của cầu Tình Yêu sông Hàn khi lên đèn
 

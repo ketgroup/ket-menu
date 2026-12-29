@@ -5,7 +5,7 @@ mo_ta: Da Nang Love Lock Bridge is a romantic night date spot by the Han River. 
 tu_khoa: Da Nang Love Lock Bridge, love lock bridge Da Nang, Han River love bridge, Da Nang date spots
 ngay: 2026-12-29
 trang_thai: xuat-ban
-anh: img/blog/k2-menu-vietnamese-taste.webp
+anh: img/blog/ket-mkt-20261211-b83c3740.webp
 anh_alt: Da Nang Love Lock Bridge glowing with colorful lights at night along the Han River
 x_default: en
 nhom: cau-tinh-yeu-da-nang-ngam-song-han
@@ -19,7 +19,7 @@ chuan: seo-v1
 
 Strolling along the **Da Nang Love Lock Bridge** offers a distinctly romantic and relaxing atmosphere for couples and groups of friends as night falls. Located right on the peaceful banks of the Han River, this spot provides an open view facing iconic bridges and sparkling lights reflecting on the water's surface. Evening is truly the best time for you and your loved one to enjoy the refreshing breeze and capture memorable moments together.
 
-![Da Nang Love Lock Bridge glowing with colorful lights at night along the Han River](img/blog/k2-menu-vietnamese-taste.webp "Da Nang Love Lock Bridge at night")
+![Da Nang Love Lock Bridge glowing with colorful lights at night along the Han River](img/blog/ket-mkt-20261211-b83c3740.webp "Da Nang Love Lock Bridge at night")
 
 ## The Romantic Beauty of the Han River Love Bridge at Night
 
