@@ -1,12 +1,12 @@
 {
   "phien": 1,
-  "cap_nhat": "2026-12-30T07:20:57+07:00",
+  "cap_nhat": "2026-12-31T07:21:13+07:00",
   "nguon": "khach_vip",
-  "tong": 522,
+  "tong": 523,
   "theo_hang": {
-    "thuong": 421,
-    "bac": 60,
-    "vang": 33,
+    "thuong": 422,
+    "bac": 59,
+    "vang": 34,
     "kim_cuong": 8
   }
 }
